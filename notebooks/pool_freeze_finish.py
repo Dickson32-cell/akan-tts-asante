@@ -194,9 +194,9 @@ def _synth(step, path, n_clips, tag):
                 continue
             gk = vk = None
             if k.endswith(".weight_g"):
-                gk, vk = k, k[:-2] + "v"
+                gk, vk = k, k[:-1] + "v"
             elif k.endswith(".weight_v"):
-                gk, vk = k[:-2] + "g", k
+                gk, vk = k[:-1] + "g", k
             elif ".parametrizations.weight.original0" in k:
                 gk, vk = k, k.replace(".original0", ".original1")
             elif ".parametrizations.weight.original1" in k:
