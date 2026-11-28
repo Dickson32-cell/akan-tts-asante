@@ -13,7 +13,7 @@ SWEEP = "/content/sweep_ff"
 REPO = "Dickson32-cell/akan-twi-mms-pool-freezeflow"
 REPOCODE = "Dickson32-cell/akan-tts-asante"
 BASE = "/content/aka_train_base"
-FINPIN = "_FINPIN_"
+FINPIN = "724ba00"
 
 def stage(n, t): print("\n" + "="*14 + f"  STAGE {n}: {t}  " + "="*14, flush=True)
 

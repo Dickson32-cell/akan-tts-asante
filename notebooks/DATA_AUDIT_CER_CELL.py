@@ -10,7 +10,7 @@ AUDIT_EVERY = 1  # FULL pass per the brief; set 10 for the quick first slice
 OUT = "/content/data_audit"
 Path(OUT).mkdir(parents=True, exist_ok=True)
 REPOCODE = "Dickson32-cell/akan-tts-asante"
-PIN = "_AUDPIN_"
+PIN = "724ba00"
 
 # evaluator from the pinned repo (same relative layout as every published scoring run)
 os.makedirs("/content/akan_eval/src", exist_ok=True)
