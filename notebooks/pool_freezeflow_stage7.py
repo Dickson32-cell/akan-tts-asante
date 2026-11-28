@@ -17,7 +17,7 @@ OUT = "/content/akan-vits-finetuned-pool-freezeflow"
 MIRROR = "/content/drive/MyDrive/UG_TTS/pool_freezeflow_ckpts"
 LOG = "/content/train_akan_pool_freezeflow.log"
 REPO = "Dickson32-cell/akan-twi-mms-pool-freezeflow"
-CFG_URL = "https://raw.githubusercontent.com/Dickson32-cell/akan-tts-asante/_PIN_/configs/akan-twi-pool-freeze.json"
+CFG_URL = "https://raw.githubusercontent.com/Dickson32-cell/akan-tts-asante/_PIN_/configs/akan-twi-pool-freezeflow.json"
 BASE = "/content/aka_train_base"
 MAXS = 26265
 
