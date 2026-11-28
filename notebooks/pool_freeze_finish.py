@@ -203,8 +203,9 @@ def _synth(step, path, n_clips, tag):
                 gk, vk = k.replace(".original1", ".original0"), k
             if gk is not None and gk in raw and vk in raw:
                 g, v = raw[gk], raw[vk]
-                dims = tuple(range(1, v.dim()))
-                norm = v.norm(dim=dims, keepdim=True).clamp_min(1e-12)
+                # shape-generic weight-norm: per-out-channel L2 over ALL remaining axes
+                # (Tensor.norm with a 3+-tuple dim raises on 4-D convs - e.g. the disc's Conv2d)
+                norm = v.reshape(v.shape[0], -1).norm(dim=1).view(v.shape[0], *([1] * (v.dim() - 1))).clamp_min(1e-12)
                 base = gk[:-len(".weight_g")] if gk.endswith(".weight_g") else gk.replace(".parametrizations.weight.original0", "")
                 out[base + ".weight"] = v * (g / norm)
                 out[base + ".parametrizations.weight.original0"] = g
