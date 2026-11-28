@@ -1,6 +1,6 @@
 # Akan TTS - STAGES 6-9 POOL-FREEZEFLOW RUN (40h, LR 5e-5; text_encoder + duration_predictor frozen; flow + decoder train)
 # Variant of the verified pool_stage7 flow. Differences vs the pool run:
-#   0. config fetched from the committed configs/akan-twi-pool-freeze.json (LR 5e-5, save_steps 1000,
+#   0. config fetched from the committed configs/akan-twi-pool-freezeflow.json (LR 5e-5, save_steps 1000,
 #      save_total_limit null so the sweep keeps every checkpoint, repo = akan-twi-mms-pool-freeze).
 #   1. FREEZE insert patched into the harness after model construction: text_encoder (+ its
 #      embeddings) and duration_predictor get requires_grad=False; frozen/trainable tensor counts printed.
