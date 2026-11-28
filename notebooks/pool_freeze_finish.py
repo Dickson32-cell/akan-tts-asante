@@ -185,6 +185,9 @@ def _synth(step, path, n_clips, tag):
         if Path(path, f).exists():
             sd.update(_lff(str(Path(path, f))))
     def _effective(raw):
+        # universal mapper: one legacy g/v pair can be needed in plain form (X.weight) or new-parametrization
+        # form (X.parametrizations.weight.original0/1) depending on the layer - so emit ALL three targets
+        # and let load_state_dict keep whichever each layer actually expects (extras land in unexpected).
         out, used = {}, set()
         for k in raw:
             if k in used:
@@ -200,9 +203,12 @@ def _synth(step, path, n_clips, tag):
                 gk, vk = k.replace(".original1", ".original0"), k
             if gk is not None and gk in raw and vk in raw:
                 g, v = raw[gk], raw[vk]
-                tgt = gk.replace(".weight_g", ".weight").replace(".parametrizations.weight.original0", ".weight")
-                norm = v.norm(dim=tuple(range(1, v.dim())), keepdim=True).clamp_min(1e-12)
-                out[tgt] = v * (g / norm)
+                dims = tuple(range(1, v.dim()))
+                norm = v.norm(dim=dims, keepdim=True).clamp_min(1e-12)
+                base = gk[:-len(".weight_g")] if gk.endswith(".weight_g") else gk.replace(".parametrizations.weight.original0", "")
+                out[base + ".weight"] = v * (g / norm)
+                out[base + ".parametrizations.weight.original0"] = g
+                out[base + ".parametrizations.weight.original1"] = v
                 used.update((gk, vk))
                 continue
             out[k] = raw[k]
