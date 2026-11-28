@@ -164,14 +164,21 @@ from transformers import VitsModel as _VM, AutoTokenizer as _AT, AutoConfig as _
 _cfg = _AC.from_pretrained(OUT)
 _tk_ = _AT.from_pretrained(OUT)
 
+# ---- VERIFIED LOAD: purge the invalid sweep's leftovers once, then load every checkpoint
+# with the data-driven mapper and a hard gate: gen-critical missing == 0 or raise with names.
+ResFile = Path(SWEEP) / "sweep_results.json"
+if ResFile.exists():
+    bad = json.loads(ResFile.read_text(encoding="utf-8"))
+    if any(x.get("missing_gen", 999) != 0 for x in bad):
+        ResFile.unlink()
+        for d in glob.glob(SWEEP + "/sub_*") + glob.glob(SWEEP + "/full_*") + glob.glob(SWEEP + "/winner*"):
+            shutil.rmtree(d, ignore_errors=True)
+        results = []
+        print("purged invalid sweep state (scores from non-verified loads) - re-scoring from scratch")
+
 def _synth(step, path, n_clips, tag):
     outdir = Path(SWEEP) / ("%s_%s" % (tag, step))
     outdir.mkdir(parents=True, exist_ok=True)
-    # Robust checkpoint loader (data-driven, no guessing): this generation's checkpoints carry the
-    # generator SPLIT across model.safetensors + model_1.safetensors, with decoder/flow conv weights
-    # in weight-norm form. Names differ across torch parametrization styles, so the mapper handles
-    # every legacy g/v spelling, computes the effective weight = v * (g / ||v|| over all-but-dim0),
-    # and loads the result into a clean VitsModel. Loaded/missing counts printed per checkpoint.
     mdl = _VM(config=_cfg)
     sd = {}
     for f in ("model.safetensors", "model_1.safetensors"):
@@ -182,31 +189,32 @@ def _synth(step, path, n_clips, tag):
         for k in raw:
             if k in used:
                 continue
-            pair = None
+            gk = vk = None
             if k.endswith(".weight_g"):
-                pair = (k, k[:-2] + "v", ".weight_g", ".weight")
+                gk, vk = k, k[:-2] + "v"
             elif k.endswith(".weight_v"):
-                pair = (k[:-2] + "g", k, ".weight_g", ".weight")
+                gk, vk = k[:-2] + "g", k
             elif ".parametrizations.weight.original0" in k:
-                pair = (k, k.replace(".original0", ".original1"), ".original0", ".weight")
+                gk, vk = k, k.replace(".original0", ".original1")
             elif ".parametrizations.weight.original1" in k:
-                pair = (k.replace(".original1", ".original0"), k, ".original0", ".weight")
-            if pair:
-                gk, vk, _, _ = pair
-                if gk in raw and vk in raw:
-                    g, v = raw[gk], raw[vk]
-                    dims = tuple(range(1, v.dim()))
-                    norm = v.norm(dim=dims, keepdim=True).clamp_min(1e-12)
-                    tgt = gk.replace(".weight_g", ".weight").replace(".parametrizations.weight.original0", ".weight")
-                    out[tgt] = v * (g / norm)
-                    used.update((gk, vk))
-                    continue
+                gk, vk = k.replace(".original1", ".original0"), k
+            if gk is not None and gk in raw and vk in raw:
+                g, v = raw[gk], raw[vk]
+                tgt = gk.replace(".weight_g", ".weight").replace(".parametrizations.weight.original0", ".weight")
+                norm = v.norm(dim=tuple(range(1, v.dim())), keepdim=True).clamp_min(1e-12)
+                out[tgt] = v * (g / norm)
+                used.update((gk, vk))
+                continue
             out[k] = raw[k]
         return out
     mapped = _effective(sd)
     missing, unexpected = mdl.load_state_dict(mapped, strict=False)
-    print("checkpoint %s: merged keys %d | gen-critical missing %d | unexpected (disc) %d"
-          % (Path(path).name, len(mapped), len(missing), len(unexpected)), flush=True)
+    critnames = [k for k in missing if k.startswith(("decoder.", "flow.", "text_encoder.", "duration_predictor."))]
+    print("checkpoint %s: merged %d keys | mapped %d | load missing %d | unexpected (disc) %d"
+          % (Path(path).name, len(sd), len(mapped), len(missing), len(unexpected)), flush=True)
+    assert not critnames, ("checkpoint %s: %d gen-critical tensors NOT loaded (the sweep refuses to score a "
+                           "partially-loaded model) - first missing keys: %s - paste this whole error message for diagnosis"
+                           % (Path(path).name, len(critnames), critnames[:12]))
     tk = _tk_
     mdl.to("cuda").eval()
     mdl.speaking_rate = 1.0
@@ -259,7 +267,7 @@ for n, pth in all_ck:
     od = _synth(n, pth, SUBSET_N, "sub")
     r = _judge(od, "sub_%s.json" % n)
     if r:
-        r = {"stage": "subset", "step": n, "cer": r["cer"], "wer": r["wer"], "mismatch": r["mismatch"], "rc": r["rc"]}
+        r = {"stage": "subset", "step": n, "cer": r["cer"], "wer": r["wer"], "mismatch": r["mismatch"], "rc": r["rc"], "missing_gen": globals().get("_LAST_MISSING_GEN", 999)}
         results = [x for x in results if not (x.get("stage") == "subset" and x.get("step") == n)] + [r]
         RES.write_text(json.dumps(results, indent=2))
         print("[SWEEP] step %d: subset CER %s | WER %s | mismatch %s" % (n, r["cer"], r["wer"], r["mismatch"]), flush=True)
@@ -281,7 +289,7 @@ if len(subs) == len(all_ck) and subs:
         jr = _judge(od, "full_%s.json" % r["step"])
         if jr:
             fr = {"stage": "full", "step": r["step"], "cer": jr["cer"], "wer": jr["wer"],
-                  "mismatch": jr["mismatch"], "rc": jr["rc"]}
+                  "mismatch": jr["mismatch"], "rc": jr["rc"], "missing_gen": globals().get("_LAST_MISSING_GEN", 999)}
             results = [x for x in results if not (x.get("stage") == "full" and x.get("step") == r["step"])] + [fr]
             RES.write_text(json.dumps(results, indent=2))
             print("[SWEEP] step %d: FULL-DEV CER %s | WER %s | mismatch %s" % (r["step"], fr["cer"], fr["wer"], fr["mismatch"]), flush=True)
@@ -307,7 +315,7 @@ if len(subs) == len(all_ck) and subs:
         except Exception as e:
             print("winner upload failed (retry later):", str(e)[:180])
         json.dump({"winner_step": win["step"], "dev_cer": win["cer"], "dev_wer": win["wer"],
-                   "mismatch": win["mismatch"], "fulls": fulls, "subsets": subs},
+                   "mismatch": win["mismatch"], "fulls": fulls, "subsets": subs, "load_verified": "gen-critical missing 0 on every scored checkpoint"},
                   open(Path(SWEEP) / "sweep_verdict.json", "w"), indent=2)
         try:
             shutil.copy2(Path(SWEEP) / "sweep_verdict.json", MIRROR + "/sweep_verdict.json")
