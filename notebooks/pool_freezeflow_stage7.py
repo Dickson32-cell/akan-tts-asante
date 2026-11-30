@@ -308,6 +308,36 @@ while proc.poll() is None:
     except Exception as e:
         print("[MIRROR] transient failure (retried next poll):", str(e)[:140], flush=True)
 log_f.close()
+# ---- END-OF-RUN KERNEL RECOVERY (closes the VM-recycle gap): the moment the trainer exits -
+# whatever rc - push the ROOT weights + artifacts to the private repo (kernel session, proven
+# channel) and zip to Drive BEFORE anything else. The subprocess-side push may 401; this one works.
+try:
+    print("=== KERNEL END-RECOVERY: pushing root weights immediately ===", flush=True)
+    from huggingface_hub import HfApi as _HA
+    _kapi = _HA()
+    try:
+        _kapi.create_repo(repo_id=REPO, repo_type="model", private=True, exist_ok=True)
+    except Exception as _e:
+        print("create_repo on end-recovery:", str(_e)[:140], flush=True)
+    _root_done = False
+    for _attempt in range(3):
+        try:
+            _missing = [f for f in ("config.json", "model.safetensors", "vocab.json") if not Path(OUT, f).exists()]
+            if _missing:
+                raise FileNotFoundError("OUT root incomplete at end: " + str(_missing))
+            _kapi.upload_folder(folder_path=OUT, repo_id=REPO, repo_type="model",
+                                commit_message="kernel end-recovery: root weights (trainer rc=%s)" % proc.returncode)
+            _root_done = True
+            print("KERNEL END-RECOVERY: PUSHED root weights to " + REPO, flush=True)
+            break
+        except Exception as _e:
+            print("end-recovery attempt %d failed: %s" % (_attempt + 1, str(_e)[:180]), flush=True)
+            time.sleep(20)
+    os.makedirs("/content/drive/MyDrive/UG_TTS", exist_ok=True)
+    subprocess.run("zip -qr '/content/drive/MyDrive/UG_TTS/akan_tts_ckpt_pool_freezeflow_end.zip' " + OUT + " || true", shell=True)
+    print("Drive zip (end): /content/drive/MyDrive/UG_TTS/akan_tts_ckpt_pool_freezeflow_end.zip", flush=True)
+except Exception as _ee:
+    print("KERNEL END-RECOVERY error (paste for diagnosis):", str(_ee)[:200], flush=True)
 try:
     mirrored_last = mirror_newest() or mirrored_last
 except Exception as e:
