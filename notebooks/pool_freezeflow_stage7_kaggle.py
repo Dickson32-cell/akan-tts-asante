@@ -192,11 +192,17 @@ stage(7, "Training (pool-freeze) - end-of-run kernel push to the private repo (p
 script = "/kaggle/tmp/finetune-hf-vits/run_vits_finetuning.py"
 if not Path(script).exists():
     raise SystemExit("harness not found - run pool_stage1.py (stages 1-5) first")
-cmd = [sys.executable, "-m", "accelerate.commands.launch", script, "/kaggle/tmp/finetune_akan_pool_freeze.json"]
+cmd = [sys.executable, "-m", "accelerate.commands.launch", "--num_processes", "1",
+       script, "/kaggle/tmp/finetune_akan_pool_freeze.json"]
+_envp = os.environ.copy()
+_envp["CUDA_VISIBLE_DEVICES"] = "0"
 print("launch args:", cmd)
+print("single-rank launch pinned to GPU 0 - this box has TWO GPUs (T4 x2) and the default launch")
+print("spawns one process per GPU; the two-rank NCCL run deadlocked in preprocessing on 30 Nov")
+print("(rank1 abort -> rank0 collective timeout). The pinned config assumes ONE GPU = 26,265 steps.")
 log_f = open(LOG, "a")
 proc = subprocess.Popen(cmd, stdout=log_f, stderr=subprocess.STDOUT, bufsize=1,
-                        universal_newlines=True, cwd=os.path.dirname(script))
+                        universal_newlines=True, cwd=os.path.dirname(script), env=_envp)
 Path("/kaggle/tmp/train_pool_freezeflow_pid.txt").write_text(str(proc.pid))
 print("launched pid:", proc.pid, "- losses appear after a few minutes; CLOSE THE LAPTOP ANY TIME - the run is on Google's GPU")
 
@@ -333,8 +339,10 @@ if proc.returncode != 0:
     print("TRAINING FAILED (or interrupted) - last lines:")
     for l in Path(LOG).read_text(errors="replace").splitlines()[-12:]:
         print("   ", l[:180])
-    print("NOTHING IS LOST - the newest checkpoint is mirrored in Drive + on the private repo: " + MIRROR)
-    print("Re-run this cell when ready - it RESUMES from the newest checkpoint (local, Drive or repo).")
+    print("NOTHING IS CORRUPT - rerun the loader when ready; on a fresh session it repeats the full")
+    print("build and trains fresh (checkpoints on this harness carry no resume metadata). If training")
+    print("had reached its first 1,000-step save, the end-recovery push would have already published")
+    print("the root weights to " + REPO + ".")
     raise SystemExit("See the lines above.")
 if mirrored_last:
     print("final mirrored checkpoint:", mirrored_last)
