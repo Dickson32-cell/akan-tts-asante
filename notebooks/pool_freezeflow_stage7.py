@@ -456,141 +456,16 @@ try:
 except Exception as e:
     print("push failed:", str(e)[:200]); print("the checkpoint zip is safe in Drive; push again later from a new session")
 
-# ---- STAGE 10: DEV-SET CHECKPOINT SWEEP (staged: 25-clip subset for all, full 100 for finalists) ----
-stage(10, "Checkpoint sweep on the dev split (staged; resumable; same family judge)")
-SWEEP = "/content/sweep_ff"
-Path(SWEEP).mkdir(parents=True, exist_ok=True)
-RES = Path(SWEEP) / "sweep_results.json"
-results = []
-if RES.exists():
-    results = json.loads(RES.read_text(encoding="utf-8"))
-    print("resumable sweep: %d checkpoints already scored, skipping those" % len(results))
-
-# evaluator fetched from the pinned repo (same relative layout: REPO = parents[1])
-EVPIN = "https://raw.githubusercontent.com/Dickson32-cell/akan-tts-asante/_PIN_"
-os.makedirs("/content/akan_eval/src", exist_ok=True)
-for fn in ("src/eval_asr.py", "src/normalize_twi.py"):
-    open("/content/akan_eval/" + fn, "wb").write(urllib.request.urlopen(EVPIN + "/" + fn, timeout=60).read())
-
-# dev refs (manifest order; 1-indexed pairs with file names containing the clip number)
-dev = json.loads(urllib.request.urlopen(EVPIN + "/data/dev_split_poolfreeze.json", timeout=60).read().decode("utf-8"))
-dev_clips = dev["clips"]
-Path("/content/dev_refs.txt").write_text("\n".join(c["norm"] for c in dev_clips) + "\n", encoding="utf-8")
-print("dev refs:", len(dev_clips), "clips | universe:", dev["universe_after_exclusions"],
-      "| seed:", dev["seed"])
-
-import torch as _t
-from safetensors.torch import load_file as _lfs
-from transformers import VitsModel as _VM, AutoTokenizer as _AT
-
-def _synth(step, path, n_clips, tag):
-    """synthesize dev clips for one checkpoint; names d_001.wav.. (1-indexed)."""
-    outdir = Path(SWEEP) / ("%s_%s" % (tag, step))
-    outdir.mkdir(parents=True, exist_ok=True)
-    mdl = _VM.from_pretrained(path)
-    tk = _AT.from_pretrained(path)
-    mdl.to("cuda").eval()
-    mdl.speaking_rate = 1.0
-    mdl.noise_scale = 0.667
-    mdl.noise_scale_w = 0.8
-    _t.manual_seed(33)
-    for i, c in enumerate(dev_clips[:n_clips]):
-        f = outdir / ("d_%03d.wav" % (i + 1))
-        if f.exists() and f.stat().st_size > 1000:
-            continue
-        inp = tk(c["norm"], return_tensors="pt")
-        with _t.no_grad():
-            o = mdl(input_ids=inp["input_ids"], attention_mask=inp["attention_mask"])
-        wv = o.waveform[0].cpu().numpy()
-        import soundfile as _sf
-        wv = wv / max(1e-6, abs(wv).max()) * 0.95
-        _sf.write(str(f), wv, 16000, subtype="PCM_16")
-    del mdl; _t.cuda.empty_cache()
-    return outdir
-
-def _judge(outdir, out_name):
-    """one full invocation of the family evaluator (judge loads per call; measured cost accepted)."""
-    cmd = [sys.executable, "/content/akan_eval/src/eval_asr.py", "--samples", str(outdir),
-           "--prompts", "/content/dev_refs.txt", "--engine", "mms_aka", "--device", "cuda",
-           "--out-eval", str(Path(SWEEP) / out_name)]
-    p = subprocess.run(cmd, capture_output=True, text=True)
-    if Path(SWEEP, out_name).exists():
-        j = json.loads(Path(SWEEP, out_name).read_text(encoding="utf-8"))
-        return {"step": None, "cer": j.get("mean_cer"), "wer": j.get("mean_wer"),
-                "mismatch": j.get("mismatch_control_cer"), "rc": p.returncode}
-    print("judge run failed (paste above for diagnosis):", (p.stdout + p.stderr)[-400:])
-    return None
-
-SUBSET_N = 25
-FINALISTS = 3
-all_ck = _ck_safe(OUT)
-print("checkpoints to sweep:", [n for n, _ in all_ck])
-for n, pth in all_ck:
-    if any(r["step"] is not None and r["step"] == n and r.get("stage") == "subset" for r in results):
-        continue
-    od = _synth(n, pth, SUBSET_N, "sub")
-    r = _judge(od, "sub_%s.json" % n)
-    if r:
-        r = {"stage": "subset", "step": n, "cer": r["cer"], "wer": r["wer"], "mismatch": r["mismatch"], "rc": r["rc"]}
-        results = [x for x in results if not (x.get("stage") == "subset" and x.get("step") == n)] + [r]
-        RES.write_text(json.dumps(results, indent=2))
-        print("[SWEEP] step %d: subset CER %s | WER %s | mismatch %s" % (n, r["cer"], r["wer"], r["mismatch"]), flush=True)
-        try:
-            shutil.copy2(RES, MIRROR + "/sweep_results.json")
-        except Exception:
-            pass
-
-subs = [r for r in results if r.get("stage") == "subset" and r.get("cer") is not None]
-if len(subs) == len(all_ck) and subs:
-    subs.sort(key=lambda r: r["cer"])
-    finalists = subs[:FINALISTS]
-    print("finalists (subset CER):", [(r["step"], r["cer"]) for r in finalists])
-    finals = [r for r in results if r.get("stage") == "full"]
-    for r in finalists:
-        if any(f["step"] == r["step"] for f in finals):
-            continue
-        pth = dict((n, p) for n, p in all_ck)[r["step"]]
-        od = _synth(r["step"], pth, len(dev_clips), "full")
-        jr = _judge(od, "full_%s.json" % r["step"])
-        if jr:
-            fr = {"stage": "full", "step": r["step"], "cer": jr["cer"], "wer": jr["wer"],
-                  "mismatch": jr["mismatch"], "rc": jr["rc"]}
-            finals.append(fr)
-            results = [x for x in results if not (x.get("stage") == "full" and x.get("step") == r["step"])] + [fr]
-            RES.write_text(json.dumps(results, indent=2))
-            print("[SWEEP] step %d: FULL-DEV CER %s | WER %s | mismatch %s" % (r["step"], fr["cer"], fr["wer"], fr["mismatch"]), flush=True)
-    fulls = [r for r in results if r.get("stage") == "full" and r.get("cer") is not None]
-    if fulls:
-        fulls.sort(key=lambda r: r["cer"])
-        win = fulls[0]
-        print("\nWINNER: checkpoint-%d | full-100-clip dev CER %s | WER %s | mismatch %s"
-              % (win["step"], win["cer"], win["wer"], win["mismatch"]))
-        stage("10b", "Publish winner: gen-only root weights (discriminator never uploads)")
-        win_dir = dict((n, p) for n, p in all_ck)[win["step"]]
-        wout = Path(SWEEP) / "winner"
-        wout.mkdir(exist_ok=True)
-        src_w = _lfs(str(Path(win_dir) / "model.safetensors"))
-        from safetensors.torch import save_file as _sfs
-        _sfs(src_w, str(Path(wout) / "model.safetensors"))
-        for f in ("config.json", "preprocessor_config.json", "vocab.json", "special_tokens_map.json",
-                  "added_tokens.json", "tokenizer_config.json"):
-            if Path(win_dir, f).exists():
-                shutil.copy2(Path(win_dir, f), Path(wout, f))
-        try:
-            _api.upload_folder(folder_path=str(wout), repo_id=REPO, repo_type="model",
-                               path_in_repo="winner", commit_message="sweep winner: gen-only root weights from checkpoint-%d (dev CER %s)" % (win["step"], win["cer"]))
-            print("winner weights uploaded (private until evaluated)")
-        except Exception as e:
-            print("winner upload failed (retry later):", str(e)[:180])
-        json.dump({"winner_step": win["step"], "dev_cer": win["cer"], "dev_wer": win["wer"],
-                   "mismatch": win["mismatch"], "fulls": fulls, "subsets": subs},
-                  open(Path(SWEEP) / "sweep_verdict.json", "w"), indent=2)
-        try:
-            shutil.copy2(Path(SWEEP) / "sweep_verdict.json", MIRROR + "/sweep_verdict.json")
-        except Exception:
-            pass
-else:
-    print("subset sweep incomplete (%d/%d scored) - rerun this cell in a new session; results resume" % (len(subs), len(all_ck)))
+# THE SWEEP runs from the VERIFIED-GATE FINISH CELL (auto-fetched at the same pinned commit:
+# _PIN_ resolves to this file's own pin, so loader, stages and finish always agree). The
+# embedded from_pretrained(checkpoint_dir) sweep is NOT used on this harness: checkpoint dirs
+# carry no config.json, and a plain hub-style load silently returns a partly-random model
+# (the flat-score class). The finish cell loads config + tokenizer from the OUT root and the
+# weights via the weight-norm mapper, and refuses to score a partially-loaded model.
+stage(10, "Dev-set sweep via the verified-gate finish cell (auto-fetched)")
+exec(urllib.request.urlopen(
+        "https://raw.githubusercontent.com/Dickson32-cell/akan-tts-asante/_PIN_/notebooks/pool_freezeflow_finish.py",
+        timeout=60).read().decode("utf-8"))
 
 print("\n=== POOL-FREEZE RUN + SWEEP COMPLETE - record the VERDICT / WINNER / rc lines ===")
 
