@@ -5,7 +5,7 @@
 import io, os, sys, json, glob, time, shutil, random, zipfile, urllib.request
 from pathlib import Path
 
-PIN = "b701d71edb3efcc2d237db85ab3146cf9cff74f1"
+PIN = "9cbfda94fb1ab48bcf0b0dc7e8017661e14cc395"
 RAW = "https://raw.githubusercontent.com/Dickson32-cell/akan-tts-asante/" + PIN + "/"
 WORK = Path("/content/battery"); WORK.mkdir(exist_ok=True)
 OUTD = WORK / "manuscript_outputs"; OUTD.mkdir(exist_ok=True)
@@ -178,5 +178,4 @@ def _load(name):
 
 MODELS = {n: _load(n) for n in ("base", "pool", "freeze", "freezeflow")}
 
-print("== PART 1 DONE (t=%.0fs) - continuing with part 2 ==" % (time.time() - T_BATT), flush=True)
-exec(urllib.request.urlopen(RAW + "notebooks/manuscript_battery2.py", timeout=60).read().decode("utf-8"))
+print("== PART 1 COMPLETE (t=%.0fs) - the loader continues with parts 2 and 3 ==" % (time.time() - T_BATT), flush=True)
