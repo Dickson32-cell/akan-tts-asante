@@ -111,6 +111,7 @@ def run_set(set_name, items, models=("base", "pool", "freeze", "freezeflow"), re
         print("[%s] REAL audio (judge floor): CER %.3f WER %.3f" % (set_name, summary["real"]["mean_cer"], summary["real"]["mean_wer"]), flush=True)
     for name in models:
         m = MODELS[name]
+        t0 = time.time()
         _prep = RES / ("per_clip_%s_%s.json" % (set_name, name))
         if _prep.exists():
             rows = json.loads(_prep.read_text(encoding="utf-8"))["rows"]
