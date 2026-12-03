@@ -5,7 +5,7 @@
 import json, re, time, urllib.request, shutil
 from pathlib import Path
 
-_RPIN = "REPAIR_PIN_PLACEHOLDER"
+_RPIN = "ec1ddcc833392a241445081a1f1b77daf05705f6"
 _RRAW = "https://raw.githubusercontent.com/Dickson32-cell/akan-tts-asante/" + _RPIN + "/"
 RES = OUTD / "results"; RES.mkdir(exist_ok=True)
 CSV_D = OUTD / "per_clip"; CSV_D.mkdir(exist_ok=True)
