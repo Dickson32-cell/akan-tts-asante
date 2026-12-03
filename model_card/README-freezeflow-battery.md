@@ -24,8 +24,9 @@ everything; the gentle variant (`akan-twi-mms-gentle`) is the earlier submitted 
 - Frozen: text encoder + embeddings + duration predictor + flow (0 of these weights updated)
 - Corpus: single narrator, 39.98 h / 28,234 train clips (+ 200 eval held out), Asante Twi
 - Training: LR 5e-5, 15 epochs, batch 16, fp16, seed 456, cosine LR schedule
-- Weights in this repo root (`winner/model.safetensors` at the time of the run) are the
-  generator only; discriminator weights are not distributed.
+- The repo root carries the sweep-winner export (checkpoint-10,000, dev CER 0.098; weight
+  norm resolved, discriminator stripped, generator only); the original training state
+  stays under `winner/`.
 
 ## Evaluation
 
