@@ -3,7 +3,7 @@
 # and prints the new commit ids.
 import urllib.request
 
-PIN = "PIN_PLACEHOLDER"
+PIN = "20a9f7a6c91482d1cfe2010d4604bf7175bee449"
 RAW = "https://raw.githubusercontent.com/Dickson32-cell/akan-tts-asante/" + PIN + "/model_card/"
 FILES = [("README-freeze-repo.md", "Dickson32-cell/akan-twi-mms-freeze"),
          ("README-freeze43-repo.md", "Dickson32-cell/akan-twi-mms-freeze43")]
