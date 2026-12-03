@@ -61,20 +61,19 @@ _up = _cf.upload()
 _zname = next(iter(_up))
 with zipfile.ZipFile(io.BytesIO(_up[_zname])) as _z:
     _z.extractall(WORK / "twi_ref")
-_csv = WORK / "twi_ref" / "twi_ref" / "heldout.csv"
-if not _csv.exists():
-    _cand = list((WORK / "twi_ref").rglob("heldout.csv"))
-    assert _cand, "heldout.csv not found inside the uploaded zip"
-    _csv = _cand[0]
-_base_ref = _csv.parent
+_cand = list((WORK / "twi_ref").rglob("heldout.csv"))
+assert _cand, "heldout.csv not found inside the uploaded zip"
+_csv = _cand[0]
+_extroot = WORK / "twi_ref"
 csv_lines = _csv.read_text(encoding="utf-8").strip().splitlines()
 assert csv_lines[0].lower().startswith("text,ref_wav"), "twi_ref csv header mismatch: " + csv_lines[0]
 TWI = []
 for l in csv_lines[1:]:
     txt, rel = l.split(",", 1)
-    w = _base_ref / rel.strip()
-    assert w.exists(), "missing ref wav inside zip: %s" % rel
-    TWI.append((txt.strip(), w))
+    fn = Path(rel.strip()).name          # locate by NAME - immune to any zip folder layout
+    _hits = [h for h in _extroot.rglob(fn) if h.suffix.lower() == ".wav"]
+    assert _hits, "clip wav not found in the extracted tree: %s" % fn
+    TWI.append((txt.strip(), _hits[0]))
 assert len(TWI) == 21, "twi_ref entries: %d" % len(TWI)
 print("twi_ref: 21 real clips + norms OK", flush=True)
 
