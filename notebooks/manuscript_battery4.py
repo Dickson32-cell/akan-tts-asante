@@ -183,7 +183,7 @@ spk_tbl = ("## 4) Speaker similarity (held-out 200)\n\n"
            "Ceiling row = real-vs-real similarity between two DIFFERENT held-out clips of the same narrator\n"
            "(adjacent pairs) - the same-speaker band model scores are read against.\n"
            "Note: twi_ref similarity is NOT meaningful (different speaker from the training narrator) and is not reported.\n\n"
-           "| model | mean | median | 95% CI |\n|---|---|---|---|\n"
+           "| model | mean | median | 95%% CI |\n|---|---|---|---|\n"
            "| REAL vs REAL (adjacent, ceiling) | %.4f | %.4f | [%.4f, %.4f] |\n"
            % (spk_c["mean"], spk_c["median"], spk_c["ci95"][0], spk_c["ci95"][1]))
 for n in ("base", "pool", "freeze", "freezeflow"):
