@@ -1,5 +1,6 @@
 # Akan TTS - MANUSCRIPT BATTERY part 3/3: listening kit + manuscript_inputs.md + outputs zip.
 # Executes after part 2 in the same session namespace.
+import random as _random
 print("== STAGE 7: listening-test kit ==", flush=True)
 _random.seed(2026)
 KIT = WORK / "listening_kit"; shutil.rmtree(KIT, ignore_errors=True); KIT.mkdir(exist_ok=True)
