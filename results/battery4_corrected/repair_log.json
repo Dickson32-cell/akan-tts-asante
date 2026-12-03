@@ -1,0 +1,17 @@
+{
+ "mode": "local-cpu-venv",
+ "judge": "facebook/mms-1b-all + aka (greedy, CPU)",
+ "real_clip_gate": {
+  "clip": "clip_01.wav",
+  "stored_hyp": "ɔmae a asomdwoee wɔ mu",
+  "rejudged_raw": "ɔmae a asomdwoee wɔ mu",
+  "rejudged_hyp": "ɔmae a asomdwoee wɔ mu",
+  "match": true,
+  "cer_from_stored": 0.375,
+  "cer_from_rejudged": 0.375
+ },
+ "synth_clips_note": "the 6 synth wavs died with the training VM - no byte-identical re-synthesis is possible without the original GPU RNG stream; for these rows the strings were never in question (only the stored CER values were wrong), and their correction = recomputation from the stored strings, same as every other row.",
+ "started": "2026-12-03 15:04:57",
+ "corrected_rows": 7,
+ "verdict": "CER_VALUES_CORRECTED"
+}
