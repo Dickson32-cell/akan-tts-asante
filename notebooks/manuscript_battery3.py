@@ -140,6 +140,15 @@ ZIP = str(WORK / "manuscript_battery_outputs.zip")
 try:
     from google.colab import files as _dl
     _dl.download(ZIP)
+    print("outputs zip downloaded")
 except Exception as e:
-    print("auto-download failed (grab the file from /content):", str(e)[:120])
+    if Path("/kaggle").exists():
+        from shutil import copy2 as _c2, copytree as _ct
+        _w = Path("/kaggle/working"); _w.mkdir(exist_ok=True)
+        _ct(str(OUTD), str(_w / "manuscript_outputs"), dirs_exist_ok=True)
+        _c2(ZIP, _w / "manuscript_battery_outputs.zip")
+        _ct(str(KIT), str(_w / "listening_kit"), dirs_exist_ok=True)
+        print("Kaggle: outputs landed in /kaggle/working - use the notebook's Output panel (right side) to download")
+    else:
+        print("auto-download failed (grab the file from /content):", str(e)[:120])
 print("\n=== BATTERY COMPLETE - headline numbers above + manuscript_inputs.md in the zip ===")

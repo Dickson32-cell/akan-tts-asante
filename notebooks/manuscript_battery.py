@@ -7,7 +7,8 @@ from pathlib import Path
 
 PIN = "9cbfda94fb1ab48bcf0b0dc7e8017661e14cc395"
 RAW = "https://raw.githubusercontent.com/Dickson32-cell/akan-tts-asante/" + PIN + "/"
-WORK = Path("/content/battery"); WORK.mkdir(exist_ok=True)
+WORK = Path("/kaggle/tmp/battery" if Path("/kaggle").exists() else "/content/battery")
+WORK.mkdir(parents=True, exist_ok=True)
 OUTD = WORK / "manuscript_outputs"; OUTD.mkdir(exist_ok=True)
 (OUTD / "per_clip").mkdir(exist_ok=True)
 T_BATT = time.time()
@@ -55,12 +56,22 @@ _drift = [i for i, (r, n) in enumerate(zip(_raw10, TEN_NORM)) if normalize_twi(r
 assert not _drift, "10-prompt normalization drift at rows %s - paste this message" % _drift
 print("repo artifacts OK (200 held-out rows; 10-prompt normalization verified)", flush=True)
 
-print("== STAGE 2: twi_ref upload ==", flush=True)
-from google.colab import files as _cf
-_up = _cf.upload()
-_zname = next(iter(_up))
-with zipfile.ZipFile(io.BytesIO(_up[_zname])) as _z:
-    _z.extractall(WORK / "twi_ref")
+KAGGLE = Path("/kaggle").exists()
+print("platform:", "KAGGLE" if KAGGLE else "Colab", flush=True)
+if KAGGLE:
+    print("== STAGE 2: twi_ref from Kaggle Inputs ==", flush=True)
+    _cands = list(Path("/kaggle/input").rglob("twi_ref.zip"))
+    assert _cands, ("twi_ref.zip not attached - Add Input (right panel > Add Input > Upload), pick twi_ref.zip, "
+                    "then run this part again. It lands under /kaggle/input/.")
+    with zipfile.ZipFile(_cands[0]) as _z:
+        _z.extractall(WORK / "twi_ref")
+else:
+    print("== STAGE 2: twi_ref upload ==", flush=True)
+    from google.colab import files as _cf
+    _up = _cf.upload()
+    _zname = next(iter(_up))
+    with zipfile.ZipFile(io.BytesIO(_up[_zname])) as _z:
+        _z.extractall(WORK / "twi_ref")
 _cand = list((WORK / "twi_ref").rglob("heldout.csv"))
 assert _cand, "heldout.csv not found inside the uploaded zip"
 _csv = _cand[0]
