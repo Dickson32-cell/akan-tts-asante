@@ -1,0 +1,203 @@
+{
+ "held200": {
+  "set": "held200",
+  "n": 200,
+  "models": {
+   "base": {
+    "mean_cer": 0.0908,
+    "mean_wer": 0.3459,
+    "median_cer": 0.0732,
+    "pace_mean_vs_real": 1.049,
+    "err_shares_pct": {
+     "del": 35.4,
+     "sub": 43.8,
+     "ins": 20.8
+    },
+    "mismatch_control": 0.999,
+    "rows_csv": "per_clip/per_clip_held200_base.csv"
+   },
+   "pool": {
+    "mean_cer": 0.1916,
+    "mean_wer": 0.5878,
+    "median_cer": 0.1801,
+    "pace_mean_vs_real": 0.927,
+    "err_shares_pct": {
+     "del": 30.1,
+     "sub": 50.4,
+     "ins": 19.5
+    },
+    "mismatch_control": 0.991,
+    "rows_csv": "per_clip/per_clip_held200_pool.csv"
+   },
+   "freeze": {
+    "mean_cer": 0.1288,
+    "mean_wer": 0.4189,
+    "median_cer": 0.1049,
+    "pace_mean_vs_real": 1.049,
+    "err_shares_pct": {
+     "del": 31.0,
+     "sub": 47.2,
+     "ins": 21.8
+    },
+    "mismatch_control": 1.0,
+    "rows_csv": "per_clip/per_clip_held200_freeze.csv"
+   },
+   "freezeflow": {
+    "mean_cer": 0.1055,
+    "mean_wer": 0.3738,
+    "median_cer": 0.0916,
+    "pace_mean_vs_real": 1.049,
+    "err_shares_pct": {
+     "del": 34.9,
+     "sub": 45.0,
+     "ins": 20.1
+    },
+    "mismatch_control": 1.0,
+    "rows_csv": "per_clip/per_clip_held200_freezeflow.csv"
+   }
+  },
+  "real": {
+   "mean_cer": 0.0878,
+   "mean_wer": 0.3828
+  }
+ },
+ "ten": {
+  "set": "ten",
+  "n": 10,
+  "models": {
+   "base": {
+    "mean_cer": 0.096,
+    "mean_wer": 0.3613,
+    "median_cer": 0.1162,
+    "pace_mean_vs_real": null,
+    "err_shares_pct": {
+     "del": 47.3,
+     "sub": 40.0,
+     "ins": 12.7
+    },
+    "mismatch_control": 0.857,
+    "rows_csv": "per_clip/per_clip_ten_base.csv"
+   },
+   "pool": {
+    "mean_cer": 0.1868,
+    "mean_wer": 0.5421,
+    "median_cer": 0.2076,
+    "pace_mean_vs_real": null,
+    "err_shares_pct": {
+     "del": 33.0,
+     "sub": 44.0,
+     "ins": 23.0
+    },
+    "mismatch_control": 0.869,
+    "rows_csv": "per_clip/per_clip_ten_pool.csv"
+   },
+   "freeze": {
+    "mean_cer": 0.0827,
+    "mean_wer": 0.3631,
+    "median_cer": 0.0787,
+    "pace_mean_vs_real": null,
+    "err_shares_pct": {
+     "del": 46.6,
+     "sub": 37.9,
+     "ins": 15.5
+    },
+    "mismatch_control": 0.874,
+    "rows_csv": "per_clip/per_clip_ten_freeze.csv"
+   },
+   "freezeflow": {
+    "mean_cer": 0.0856,
+    "mean_wer": 0.3814,
+    "median_cer": 0.0832,
+    "pace_mean_vs_real": null,
+    "err_shares_pct": {
+     "del": 54.7,
+     "sub": 32.1,
+     "ins": 13.2
+    },
+    "mismatch_control": 0.854,
+    "rows_csv": "per_clip/per_clip_ten_freezeflow.csv"
+   }
+  }
+ },
+ "twi21": {
+  "set": "twi21",
+  "n": 21,
+  "models": {
+   "base": {
+    "mean_cer": 0.1275,
+    "mean_wer": 0.566,
+    "median_cer": 0.1,
+    "pace_mean_vs_real": 0.765,
+    "err_shares_pct": {
+     "del": 23.8,
+     "sub": 54.0,
+     "ins": 22.2
+    },
+    "mismatch_control": 0.873,
+    "rows_csv": "per_clip/per_clip_twi21_base.csv"
+   },
+   "pool": {
+    "mean_cer": 0.2568,
+    "mean_wer": 0.7547,
+    "median_cer": 0.25,
+    "pace_mean_vs_real": 0.557,
+    "err_shares_pct": {
+     "del": 28.6,
+     "sub": 48.6,
+     "ins": 22.9
+    },
+    "mismatch_control": 0.876,
+    "rows_csv": "per_clip/per_clip_twi21_pool.csv"
+   },
+   "freeze": {
+    "mean_cer": 0.219,
+    "mean_wer": 0.7418,
+    "median_cer": 0.2,
+    "pace_mean_vs_real": 0.765,
+    "err_shares_pct": {
+     "del": 26.1,
+     "sub": 54.3,
+     "ins": 19.6
+    },
+    "mismatch_control": 0.893,
+    "rows_csv": "per_clip/per_clip_twi21_freeze.csv"
+   },
+   "freezeflow": {
+    "mean_cer": 0.1736,
+    "mean_wer": 0.6641,
+    "median_cer": 0.1304,
+    "pace_mean_vs_real": 0.765,
+    "err_shares_pct": {
+     "del": 24.7,
+     "sub": 58.4,
+     "ins": 16.9
+    },
+    "mismatch_control": 0.862,
+    "rows_csv": "per_clip/per_clip_twi21_freezeflow.csv"
+   }
+  },
+  "real": {
+   "mean_cer": 0.0594,
+   "mean_wer": 0.4168
+  }
+ },
+ "dev100_base": {
+  "set": "dev100_base",
+  "n": 100,
+  "models": {
+   "base": {
+    "mean_cer": 0.0888,
+    "mean_wer": 0.344,
+    "median_cer": 0.0721,
+    "pace_mean_vs_real": null,
+    "err_shares_pct": {
+     "del": 37.2,
+     "sub": 44.5,
+     "ins": 18.3
+    },
+    "mismatch_control": 0.938,
+    "rows_csv": "per_clip/per_clip_dev100_base_base.csv"
+   }
+  }
+ }
+}

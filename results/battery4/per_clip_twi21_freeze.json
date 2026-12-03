@@ -1,0 +1,237 @@
+{
+ "set": "twi21",
+ "model": "freeze",
+ "rows": [
+  {
+   "idx": 1,
+   "file": "twi2_freeze_001.wav",
+   "ref": "ghana yɛ ɔman a asomdwoe wɔ mu",
+   "hyp": "dana yɛɛ ɔman a asomdie wɔ mu",
+   "cer": 0.2083,
+   "wer": 0.4286,
+   "dur_synth": 2.832,
+   "dur_real": 2.14,
+   "pace": 1.323
+  },
+  {
+   "idx": 2,
+   "file": "twi2_freeze_002.wav",
+   "ref": "sukuu mmofra nkɔ sukuu",
+   "hyp": "sokuru mo fra nkɔ sokuru",
+   "cer": 0.2632,
+   "wer": 1.0,
+   "dur_synth": 1.776,
+   "dur_real": 3.37,
+   "pace": 0.527
+  },
+  {
+   "idx": 3,
+   "file": "twi2_freeze_003.wav",
+   "ref": "koforidua yɛ ahenkuro",
+   "hyp": "kofodua yɛ ahenkuro",
+   "cer": 0.1053,
+   "wer": 0.3333,
+   "dur_synth": 2.064,
+   "dur_real": 2.8,
+   "pace": 0.737
+  },
+  {
+   "idx": 4,
+   "file": "twi2_freeze_004.wav",
+   "ref": "koforidua yɛ dwaben anafo ahenkuro",
+   "hyp": "kɔforedua yɛ deabanin ana fo ahen kuro",
+   "cer": 0.2,
+   "wer": 1.2,
+   "dur_synth": 2.672,
+   "dur_real": 3.94,
+   "pace": 0.678
+  },
+  {
+   "idx": 5,
+   "file": "twi2_freeze_005.wav",
+   "ref": "dwene kɔ kan",
+   "hyp": "gyele ɔken",
+   "cer": 0.5,
+   "wer": 1.0,
+   "dur_synth": 1.328,
+   "dur_real": 1.99,
+   "pace": 0.667
+  },
+  {
+   "idx": 6,
+   "file": "twi2_freeze_006.wav",
+   "ref": "mepɛ agodie",
+   "hyp": "ne pɛ abodie",
+   "cer": 0.2,
+   "wer": 1.5,
+   "dur_synth": 1.664,
+   "dur_real": 1.72,
+   "pace": 0.967
+  },
+  {
+   "idx": 7,
+   "file": "twi2_freeze_007.wav",
+   "ref": "mani agye",
+   "hyp": "me ni agyi",
+   "cer": 0.25,
+   "wer": 1.5,
+   "dur_synth": 1.152,
+   "dur_real": 1.61,
+   "pace": 0.716
+  },
+  {
+   "idx": 8,
+   "file": "twi2_freeze_008.wav",
+   "ref": "mesi dan",
+   "hyp": "mesi dan",
+   "cer": 0.0,
+   "wer": 0.0,
+   "dur_synth": 1.024,
+   "dur_real": 1.21,
+   "pace": 0.846
+  },
+  {
+   "idx": 9,
+   "file": "twi2_freeze_009.wav",
+   "ref": "nnipa wɔ kuro no mu",
+   "hyp": "nnipa awokoro no mu",
+   "cer": 0.2,
+   "wer": 0.4,
+   "dur_synth": 1.408,
+   "dur_real": 1.76,
+   "pace": 0.8
+  },
+  {
+   "idx": 10,
+   "file": "twi2_freeze_010.wav",
+   "ref": "papa no yɛ nipa pa",
+   "hyp": "ɛyan yɛ ni pare",
+   "cer": 0.4286,
+   "wer": 0.8,
+   "dur_synth": 1.664,
+   "dur_real": 2.05,
+   "pace": 0.812
+  },
+  {
+   "idx": 11,
+   "file": "twi2_freeze_011.wav",
+   "ref": "sɔre na hyerɛn",
+   "hyp": "sɔrenasirae",
+   "cer": 0.4167,
+   "wer": 0.6667,
+   "dur_synth": 1.264,
+   "dur_real": 1.55,
+   "pace": 0.815
+  },
+  {
+   "idx": 12,
+   "file": "twi2_freeze_012.wav",
+   "ref": "ma yɛnkɔ",
+   "hyp": "ma yɛnkɔ",
+   "cer": 0.0,
+   "wer": 0.0,
+   "dur_synth": 0.992,
+   "dur_real": 1.57,
+   "pace": 0.632
+  },
+  {
+   "idx": 13,
+   "file": "twi2_freeze_013.wav",
+   "ref": "animguasɛɛ mfata ɔkanniba",
+   "hyp": "nim kuɔ sɛ mfata ɔkani bo",
+   "cer": 0.2609,
+   "wer": 1.6667,
+   "dur_synth": 2.432,
+   "dur_real": 4.04,
+   "pace": 0.602
+  },
+  {
+   "idx": 14,
+   "file": "twi2_freeze_014.wav",
+   "ref": "sɔ me nsa",
+   "hyp": "swa mensan",
+   "cer": 0.4286,
+   "wer": 1.0,
+   "dur_synth": 1.152,
+   "dur_real": 1.71,
+   "pace": 0.674
+  },
+  {
+   "idx": 15,
+   "file": "twi2_freeze_015.wav",
+   "ref": "abɔdeɛ mu nyansapɛ",
+   "hyp": "bɔdeɛ mu nyansa pɛ",
+   "cer": 0.0625,
+   "wer": 1.0,
+   "dur_synth": 1.6,
+   "dur_real": 2.61,
+   "pace": 0.613
+  },
+  {
+   "idx": 16,
+   "file": "twi2_freeze_016.wav",
+   "ref": "atoyerɛnkyɛm ato ɔman no",
+   "hyp": "kye yɛ nkyɛm atoo ɔman no",
+   "cer": 0.1905,
+   "wer": 1.0,
+   "dur_synth": 2.144,
+   "dur_real": 2.43,
+   "pace": 0.882
+  },
+  {
+   "idx": 17,
+   "file": "twi2_freeze_017.wav",
+   "ref": "apueemantam yɛ fɛ yie",
+   "hyp": "primanta yɛ fɛ yi",
+   "cer": 0.3333,
+   "wer": 0.5,
+   "dur_synth": 1.776,
+   "dur_real": 2.49,
+   "pace": 0.713
+  },
+  {
+   "idx": 18,
+   "file": "twi2_freeze_018.wav",
+   "ref": "fantefoɔ no tee sɛ asantefoɔ reba no wɔdwanee",
+   "hyp": "twankefoɔ no tee sɛ asantefoɔ reba no wɔtwane",
+   "cer": 0.1316,
+   "wer": 0.25,
+   "dur_synth": 3.808,
+   "dur_real": 4.32,
+   "pace": 0.881
+  },
+  {
+   "idx": 19,
+   "file": "twi2_freeze_019.wav",
+   "ref": "akyerɛkyerɛfoɔ wɔ abadaeɛ",
+   "hyp": "kyerɛkyerɛfoɔ wɔ abadanɛ",
+   "cer": 0.087,
+   "wer": 0.6667,
+   "dur_synth": 2.192,
+   "dur_real": 2.37,
+   "pace": 0.925
+  },
+  {
+   "idx": 20,
+   "file": "twi2_freeze_020.wav",
+   "ref": "nnipa nni agyɛ",
+   "hyp": "nnipa nni apya",
+   "cer": 0.1667,
+   "wer": 0.3333,
+   "dur_synth": 1.296,
+   "dur_real": 2.05,
+   "pace": 0.632
+  },
+  {
+   "idx": 21,
+   "file": "twi2_freeze_021.wav",
+   "ref": "nimdeɛ ne tumi",
+   "hyp": "numdea ne tumi",
+   "cer": 0.1667,
+   "wer": 0.3333,
+   "dur_synth": 1.376,
+   "dur_real": 2.224,
+   "pace": 0.619
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+idx,ref,hyp,cer,wer
+1,mema wo akye me nuanom wo ho te sɛn,mɛma wo akyeɛ me nuanom mu ho tesɛn,0.1481,0.5556
+2,yɛfrɛ wo sɛ aba awurom na adidi nna na wɔkɔɔ adwuma,yɛfrɛ wo sɛ aba rom na adidi na na wɔkɔ adwumu,0.1463,0.3636
+3,ɛda bɔne ɛnyɛ nea mɛsɔ hwɛ na mɛbɔ mmɔden ara,ɛda bɔne ɛnyɛ nea mɛsɔ hwɛ na mɛbɔ mmɔden ara,0.0,0.0
+4,sukuu no mu suani no bɔɔ mfomsoɔ enti ne kyereɛ gyinaa hɔ,sokuruu no mu suani no bɔ mfo nsoɔ enti nekyereɛ gyina hɔ,0.1304,0.5833
+5,ɔkraman no suro wia na ɛnnyɛ nea ɔhunu no,ɔkraman no soro wia na ɛnyɛ nea ɔhu no,0.1212,0.3333
+6,mɛtoa so ara na mempam wo fa wo ho so na dwenso,mɛto aso ara na me mpa m fa wo ho so na dwɛ so,0.1111,0.5833
+7,afe mpem mmienu ne aduonu nsia mu no sika a yɛde bɛboa mpɔtam hɔfoɔ bɛyɛ aduonu num sɛdeɛ ɛbɛyɛ mɛ,fempem yenu ne aduinu nseamu nu sika a yɛde bɛboa mpɔtɛm ɔfoɔ bɛyɛ aduinunum sɛdeɛ ɛbɛyɔ me,0.1519,0.65
+8,ɔpanyin no ka kyerɛɛ wɔn sɛ monnye mo ho mfie na yɛnkɔ yɛn adwuma no nyinaa yie,ɔpanyi no ka kyerɛɛ wɔn sɛ monye mo ho mfie na yɛm kɔ yɛn adwuma no nyinaa yi,0.0635,0.2941
+9,adwuma pa akoma pa na ɛno na ɛkyerɛ obi mu nimdeɛ,adwuma pa akoma pa na ɛno na ɛkyerɛ obi mu nimdeɛ,0.0,0.0
+10,ankasa sɛ wohyira wo dwuma a kwaaman na wɔbɛka wo ho asɛm,nkasa sɛ wohyira wo dwuma a kwaman na wɔbɛka wɔn ho asɛm,0.087,0.25

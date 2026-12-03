@@ -1,0 +1,22 @@
+idx,file,ref,hyp,cer,wer,dur_real
+1,clip_01.wav,ghana yɛ ɔman a asomdwoe wɔ mu,ɔmae a asomdwoee wɔ mu,0.125,0.4286,2.14
+2,clip_02.wav,sukuu mmofra nkɔ sukuu,sukuu mmofra nko sukuw,0.1053,0.5,3.37
+3,clip_03.wav,koforidua yɛ ahenkuro,kɔforedua yɛ ahenkuro,0.1053,0.3333,2.8
+4,clip_04.wav,koforidua yɛ dwaben anafo ahenkuro,kɔforidua ayɛ dwaben anaafo ahenkuro,0.1,0.6,3.94
+5,clip_05.wav,dwene kɔ kan,dwene kɔ kan,0.0,0.0,1.99
+6,clip_06.wav,mepɛ agodie,mepɛ agodie,0.0,0.0,1.72
+7,clip_07.wav,mani agye,m'ani agye,0.125,0.5,1.61
+8,clip_08.wav,mesi dan,mesi dan,0.0,0.0,1.21
+9,clip_09.wav,nnipa wɔ kuro no mu,nnipa wɔ kurow no mu,0.0667,0.2,1.76
+10,clip_10.wav,papa no yɛ nipa pa,papa no yɛ nipapa,0.0,0.4,2.05
+11,clip_11.wav,sɔre na hyerɛn,sɔre na hyerɛn,0.0,0.0,1.55
+12,clip_12.wav,ma yɛnkɔ,ma yɛn kɔ,0.0,1.0,1.57
+13,clip_13.wav,animguasɛɛ mfata ɔkanniba,animguaseɛ mfata ɔka ani ba,0.087,1.3333,4.04
+14,clip_14.wav,sɔ me nsa,sɔ mensa,0.0,0.6667,1.71
+15,clip_15.wav,abɔdeɛ mu nyansapɛ,abɔdeɛ mu nyansa pɛ,0.0,0.6667,2.61
+16,clip_16.wav,atoyerɛnkyɛm ato ɔman no,atoyerɛnkyɛm ato ɔmae no,0.0476,0.25,2.43
+17,clip_17.wav,apueemantam yɛ fɛ yie,apuaɛmantam yɛ fayie,0.1667,0.75,2.49
+18,clip_18.wav,fantefoɔ no tee sɛ asantefoɔ reba no wɔdwanee,fantefoɔ no tee sɛ asantefoɔ reba no wodwanee,0.0263,0.125,4.32
+19,clip_19.wav,akyerɛkyerɛfoɔ wɔ abadaeɛ,akyerɛkyerɛfoɔ wɔ abadayɛ,0.0435,0.3333,2.37
+20,clip_20.wav,nnipa nni agyɛ,nnipa nni ayɛ,0.0833,0.3333,2.05
+21,clip_21.wav,nimdeɛ ne tumi,nimdeɛ ma tumi,0.1667,0.3333,2.224

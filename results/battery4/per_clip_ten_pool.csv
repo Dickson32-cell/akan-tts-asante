@@ -1,0 +1,11 @@
+idx,file,ref,hyp,cer,wer,dur_synth,dur_real,pace
+1,ten_pool_001.wav,mema wo akye me nuanom wo ho te sɛn,mɛmma wo ahye me nianom wo hɔ te sɛ,0.2222,0.5556,3.312,,
+2,ten_pool_002.wav,yɛfrɛ wo sɛ aba awurom na adidi nna na wɔkɔɔ adwuma,ne ɛfrɛ w sɛ aba aurom na didi na na wɔkɔaa adwiuma,0.2195,0.7273,3.552,,
+3,ten_pool_003.wav,ɛda bɔne ɛnyɛ nea mɛsɔ hwɛ na mɛbɔ mmɔden ara,ɛdabɔne aneɛ nea ma sɔ hwɛ na mabɔ mo deɛn aa,0.2222,0.9,3.968,,
+4,ten_pool_004.wav,sukuu no mu suani no bɔɔ mfomsoɔ enti ne kyereɛ gyinaa hɔ,soku nomusuani no bɔmfo msuɔ enti na kyereɛ gyinaa n,0.1522,0.5833,4.896,,
+5,ten_pool_005.wav,ɔkraman no suro wia na ɛnnyɛ nea ɔhunu no,ɔka aman no suo wia na ɛnyɛ nea ɔhu no,0.1515,0.5556,3.04,,
+6,ten_pool_006.wav,mɛtoa so ara na mempam wo fa wo ho so na dwenso,mɛtoɔ soaa na mempa mo fa wo ho so na adeɛ nso,0.1667,0.5833,4.096,,
+7,ten_pool_007.wav,afe mpem mmienu ne aduonu nsia mu no sika a yɛde bɛboa mpɔtam hɔfoɔ bɛyɛ aduonu num sɛdeɛ ɛbɛyɛ mɛ,afe mpamienu ne yɛ aduonu nseamunu sika yɛde bɛboa ɛnkɔ tammɔfoɔ bɛyɛ adu u nomu sɛdeɛ ɛbɛyɛ no,0.2278,0.65,7.776,,
+8,ten_pool_008.wav,ɔpanyin no ka kyerɛɛ wɔn sɛ monnye mo ho mfie na yɛnkɔ yɛn adwuma no nyinaa yie,ɔpannie no ka kyerɛɛ wɔn sɛ monyɛ mo ho mfie na yɛkɔ yɛn adwuma no nyinaa yie,0.0794,0.1765,4.832,,
+9,ten_pool_009.wav,adwuma pa akoma pa na ɛno na ɛkyerɛ obi mu nimdeɛ,adwuma pa akoma pa na ɛno na kyerɛɛ obi no onyimgie,0.2308,0.2727,3.52,,
+10,ten_pool_010.wav,ankasa sɛ wohyira wo dwuma a kwaaman na wɔbɛka wo ho asɛm,naankasa sɛ wokyirɛ wo odwuma a kɔamaɛ na wɔbɛka wo no asɛm,0.1957,0.4167,3.664,,

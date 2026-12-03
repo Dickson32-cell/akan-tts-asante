@@ -1,0 +1,22 @@
+idx,file,ref,hyp,cer,wer,dur_synth,dur_real,pace
+1,twi2_freezeflow_001.wav,ghana yɛ ɔman a asomdwoe wɔ mu,da na yɛ ɔman a asomtwɛ wɔ mu,0.2083,0.4286,2.832,2.14,1.323
+2,twi2_freezeflow_002.wav,sukuu mmofra nkɔ sukuu,so kuro mu fram kɔ sokuo,0.3684,1.5,1.776,3.37,0.527
+3,twi2_freezeflow_003.wav,koforidua yɛ ahenkuro,hoforodua yɛ ahenkuro,0.1053,0.3333,2.064,2.8,0.737
+4,twi2_freezeflow_004.wav,koforidua yɛ dwaben anafo ahenkuro,koforodua yɛ dwabɛn anafo ahen kuro,0.0667,0.8,2.672,3.94,0.678
+5,twi2_freezeflow_005.wav,dwene kɔ kan,dwere ɔkane,0.3,1.0,1.328,1.99,0.667
+6,twi2_freezeflow_006.wav,mepɛ agodie,me pɛ abodie,0.1,1.5,1.664,1.72,0.967
+7,twi2_freezeflow_007.wav,mani agye,me ni agye,0.125,1.0,1.152,1.61,0.716
+8,twi2_freezeflow_008.wav,mesi dan,mesi dan,0.0,0.0,1.024,1.21,0.846
+9,twi2_freezeflow_009.wav,nnipa wɔ kuro no mu,nnipa wo koro no mu,0.1333,0.4,1.408,1.76,0.8
+10,twi2_freezeflow_010.wav,papa no yɛ nipa pa,egya no yɛ nipa,0.3571,0.4,1.664,2.05,0.812
+11,twi2_freezeflow_011.wav,sɔre na hyerɛn,sore nasirai,0.5,1.0,1.264,1.55,0.815
+12,twi2_freezeflow_012.wav,ma yɛnkɔ,ma yɛnkɔ,0.0,0.0,0.992,1.57,0.632
+13,twi2_freezeflow_013.wav,animguasɛɛ mfata ɔkanniba,nim gua sɛ mfata ɔkani mu,0.2174,1.6667,2.432,4.04,0.602
+14,twi2_freezeflow_014.wav,sɔ me nsa,soa me nsa,0.2857,0.3333,1.152,1.71,0.674
+15,twi2_freezeflow_015.wav,abɔdeɛ mu nyansapɛ,bɔdeɛ mu nyansa pɛ,0.0625,1.0,1.6,2.61,0.613
+16,twi2_freezeflow_016.wav,atoyerɛnkyɛm ato ɔman no,ferankyɛm ato ɔma no,0.1905,0.5,2.144,2.43,0.882
+17,twi2_freezeflow_017.wav,apueemantam yɛ fɛ yie,primantale yɛ fɛ yi,0.3889,0.5,1.776,2.49,0.713
+18,twi2_freezeflow_018.wav,fantefoɔ no tee sɛ asantefoɔ reba no wɔdwanee,trantefoɔ no tee sɛ asantefoɔ reba no wodwane,0.1053,0.25,3.808,4.32,0.881
+19,twi2_freezeflow_019.wav,akyerɛkyerɛfoɔ wɔ abadaeɛ,kyerɛkyerɛfoɔ wɔɔ abadan ɛ,0.1304,1.3333,2.192,2.37,0.925
+20,twi2_freezeflow_020.wav,nnipa nni agyɛ,nnipa nni agyɛ,0.0,0.0,1.296,2.05,0.632
+21,twi2_freezeflow_021.wav,nimdeɛ ne tumi,nimdeɛ ne tumi,0.0,0.0,1.376,2.224,0.619

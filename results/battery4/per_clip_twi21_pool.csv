@@ -1,0 +1,22 @@
+idx,file,ref,hyp,cer,wer,dur_synth,dur_real,pace
+1,twi2_pool_001.wav,ghana yɛ ɔman a asomdwoe wɔ mu,ha na yɛ ɔma yɛ asomdwoe wom,0.2083,0.8571,1.76,2.14,0.822
+2,twi2_pool_002.wav,sukuu mmofra nkɔ sukuu,sukuu mu fra nkɔ suku,0.1579,0.75,1.44,3.37,0.427
+3,twi2_pool_003.wav,koforidua yɛ ahenkuro,kofori bia yɛa anyinkuru,0.3684,1.3333,1.312,2.8,0.469
+4,twi2_pool_004.wav,koforidua yɛ dwaben anafo ahenkuro,kofiridu a a yi adwabanan anafo ahe nkutu,0.3,1.4,1.792,3.94,0.455
+5,twi2_pool_005.wav,dwene kɔ kan,line kokana,0.5,1.0,0.592,1.99,0.297
+6,twi2_pool_006.wav,mepɛ agodie,mepɛ abuo diɛ,0.3,1.0,0.928,1.72,0.54
+7,twi2_pool_007.wav,mani agye,na ni age,0.25,1.5,0.56,1.61,0.348
+8,twi2_pool_008.wav,mesi dan,mesi da,0.1429,0.5,1.28,1.21,1.058
+9,twi2_pool_009.wav,nnipa wɔ kuro no mu,nnipa wɔ koro no mu,0.0667,0.2,0.944,1.76,0.536
+10,twi2_pool_010.wav,papa no yɛ nipa pa,apa no yɛ nni pa a,0.2143,0.6,1.664,2.05,0.812
+11,twi2_pool_011.wav,sɔre na hyerɛn,awenaaa,0.5833,0.6667,0.72,1.55,0.465
+12,twi2_pool_012.wav,ma yɛnkɔ,ma yɛnko,0.1429,0.5,0.672,1.57,0.428
+13,twi2_pool_013.wav,animguasɛɛ mfata ɔkanniba,ɛnim wuasɛ mfata ɔka nyi,0.2609,1.3333,1.664,4.04,0.412
+14,twi2_pool_014.wav,sɔ me nsa,taminta,0.5714,0.6667,0.528,1.71,0.309
+15,twi2_pool_015.wav,abɔdeɛ mu nyansapɛ,abɔdeɛ mu nyansa,0.125,0.3333,1.28,2.61,0.49
+16,twi2_pool_016.wav,atoyerɛnkyɛm ato ɔman no,ateyɛrɛnkyɛm ato ɔmanno,0.0952,0.75,1.68,2.43,0.691
+17,twi2_pool_017.wav,apueemantam yɛ fɛ yie,aporemaarntam yɛ fe yi,0.3333,0.75,1.392,2.49,0.559
+18,twi2_pool_018.wav,fantefoɔ no tee sɛ asantefoɔ reba no wɔdwanee,fantefoɔ no teɛn sɛ asantefoɔ ɔba no wɔdwane,0.1316,0.375,4.096,4.32,0.948
+19,twi2_pool_019.wav,akyerɛkyerɛfoɔ wɔ abadaeɛ,asrekyeafoɔ wɔ abadan yɛn,0.3913,1.0,1.6,2.37,0.675
+20,twi2_pool_020.wav,nnipa nni agyɛ,nnipa nni apea,0.25,0.3333,0.96,2.05,0.468
+21,twi2_pool_021.wav,nimdeɛ ne tumi,nimdeɛ ne tumi,0.0,0.0,1.104,2.224,0.496

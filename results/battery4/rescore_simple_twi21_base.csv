@@ -1,0 +1,22 @@
+idx,ref,hyp,cer,wer
+1,ghana yɛ ɔman a asomdwoe wɔ mu,naanna yɛ ɔman a asomdwoɛ wɔ mu,0.1667,0.2857
+2,sukuu mmofra nkɔ sukuu,so kuro mofra nkɔ soko,0.3158,1.0
+3,koforidua yɛ ahenkuro,ɔforo dua yɛ ahenkuro,0.1579,0.6667
+4,koforidua yɛ dwaben anafo ahenkuro,koforedua yɛ deaban anafo ahen kuro,0.1,0.8
+5,dwene kɔ kan,dwele ɔka no,0.3,1.0
+6,mepɛ agodie,mepɛ abodie,0.1,0.5
+7,mani agye,meni agye,0.125,0.5
+8,mesi dan,mesi dan,0.0,0.0
+9,nnipa wɔ kuro no mu,nnipa wɔ koro no mu,0.0667,0.2
+10,papa no yɛ nipa pa,ayya no yɛ nnipa,0.4286,0.6
+11,sɔre na hyerɛn,sɔre na hyerɛn,0.0,0.0
+12,ma yɛnkɔ,ma yɛn kɔ,0.0,1.0
+13,animguasɛɛ mfata ɔkanniba,nim gua sɛ mfata ɔka nni bo,0.1304,2.0
+14,sɔ me nsa,sɔ me nsa,0.0,0.0
+15,abɔdeɛ mu nyansapɛ,bɔdeɛ mu nyansa pɛ,0.0625,1.0
+16,atoyerɛnkyɛm ato ɔman no,sɛ yɛnkyɛm ato ɔma no,0.2381,0.75
+17,apueemantam yɛ fɛ yie,perima ntan yɛ fɛ i yi,0.3889,1.0
+18,fantefoɔ no tee sɛ asantefoɔ reba no wɔdwanee,kantefoɔ no tee sɛ asantefoɔ reba no wɔdwane,0.0526,0.25
+19,akyerɛkyerɛfoɔ wɔ abadaeɛ,kyerɛkyerɛfoɔ wɔ abadaeɛ,0.0435,0.3333
+20,nnipa nni agyɛ,nnipa nni agyɛ,0.0,0.0
+21,nimdeɛ ne tumi,nimdeɛ ne tumi,0.0,0.0

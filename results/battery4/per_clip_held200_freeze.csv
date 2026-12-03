@@ -1,0 +1,201 @@
+idx,file,ref,hyp,cer,wer,dur_synth,dur_real,pace
+1,held_freeze_001.wav,ɔno nso na ɔhwinhwim ne pea atɔfoɔ ahasa soɔ na ɔwɔ din baasa no mu,ɔno nso na ɔhiwihwim ne prea atɔfoɔ ahasasoɔ na ɔwo din basa no mu,0.0943,0.4,5.808,5.5,1.056
+2,held_freeze_002.wav,na dawid boaa aaron mma ne lewifoɔ no ano kehat mma no mu ɔsafohene uriel ne ne nuanom ɔha aduonu,na dawid boa aerɔmma ne lawifoɔ no ano ketatma no mu ɔsɔfo he reɛr ne ne nyanom ɔha aduo no,0.1923,0.6,8.48,8.14,1.042
+3,held_freeze_003.wav,deɛ ɔtɔ so dunan ne matitia ne mma ne ne nuanom wɔyɛ dummienu,deɛ ɔto so benan ne batitia ne mma ne ne nuanom wɔyɛ dumii nu,0.1224,0.3846,5.568,4.38,1.271
+4,held_freeze_004.wav,na semida mma ne ahian sekem likhi ne aniam,nasɛ mi dama ne ahan sekam yihii ne aneɛn,0.2857,0.7778,4.336,4.2,1.032
+5,held_freeze_005.wav,wiɛ ɛtwa sɛ fekuo ahodoɔ ba mo mu na wɔn a wɔfra no ada adi mo mu,wiɛ yɛtwa sɛ so kuo awodoɔba mo mu na wɔn a wɔfra no ada adi mo mu,0.0816,0.2353,6.0,7.02,0.855
+6,held_freeze_006.wav,na deɛ ɔdi na ɔnom sɛdeɛ ɛnsɛ no ɔdi nom de atemmuo ba ɔno ara ne so ɛfiri sɛ wammu nipadua no yie,na deɛ wɔdi na ɔnom sɛdeɛ ɛnsɛ no wɔdi nom de atemmuo ba ɔno ara so ɛfiri sɛ wɔamu nnipadua no yi,0.1053,0.2609,9.136,7.74,1.18
+7,held_freeze_007.wav,na mo nso moyɛ kristo nipadua ne akwaa mmaako mmaako,na mo nso moyɛ kristo nipadua ne akwamako mako,0.1163,0.3,3.952,3.42,1.156
+8,held_freeze_008.wav,na deɛ ɔde ne ho bɔ awurade ho no ne no yɛ honhom baako,na deɛ ɔde ne ho bɔ awurade ho na ɛno yɛ honhom mmako,0.119,0.2857,4.72,3.46,1.364
+9,held_freeze_009.wav,yɛtwerɛ yeinom brɛ mo na yɛn anigyeɛ awie pɛyɛ,yɛtweɛ yiinom brɛ mo na yɛ anigye awi pɛeɛ,0.1579,0.6667,3.504,3.98,0.88
+10,held_freeze_010.wav,na sɛ yɛdi n'ahyɛdeɛ so a ɛno ara na yɛde hunu sɛ yɛnim no,na seɛ yɛdin ahyɛdeɛsoa ɛno ara na yɛadi hu sɛ yɛnnim no,0.1556,0.5714,4.832,4.88,0.99
+11,held_freeze_011.wav,yei mu na yɛhunu nokorɛ honhom ne nnaadaa honhom,yei mu na yɛhunuu nokura honhom ne nnadaa honhom,0.1,0.3333,4.0,3.9,1.026
+12,held_freeze_012.wav,na yɛnim sɛ nyankopɔn ba no aba na wabɛma yɛn nteaseɛ a yɛde hunu ɔnokwafoɔ no,na yɛnim sɛ nyankopɔn ba no aba na wɔabɛma yɛn ntiaseɛ a yɛde hu ɔnokwafoɔ no,0.0635,0.1875,6.656,6.56,1.015
+13,held_freeze_013.wav,na rehoboam sii mu kɔɔ sekem na sekem na israel nyinaa aba sɛ wɔrebɛsi no hene,na ayahubɔm sii mu kɔɔ setem na sekem na israel nyinaa aba sɛ wɔrebɛsi no hene,0.1111,0.125,7.248,6.08,1.192
+14,held_freeze_014.wav,na asɛm yi danee bɔne na ɔman no fa kɔɔ baako yi anim wɔ dan na baako no nso kɔɔ betel,na asɛm yi danee bɔne na ɔmaa no fa kɔɔ bako yi anim wɔ dɛn na bako no nso kɔɔ bɛta,0.1061,0.2381,7.136,7.08,1.008
+15,held_freeze_015.wav,na ne ba abiam bɛdii n'adeɛ,na ne ba abeɛm bɛdi nadeɛ,0.1818,0.5,2.464,4.0,0.616
+16,held_freeze_016.wav,na hiram firii tiro bɛhwɛɛ nkuro a salomo de maa no no nanso ansɔ n'ani,na asoram firii tiro bɛhwɛɛ nkuro a saremu demaa no no nanso ansɔ ne ani,0.1228,0.4,5.472,6.2,0.883
+17,held_freeze_017.wav,enti mommɔ mo adwene mu abɔsoɔ mo ani nna hɔ na momma mo ani nna adom a wɔde rebrɛ mo yesu kristo ahoyie mu no so koraa,enti monwɔ wo adwene mu abɔsoɔ mo ani nna hɔ na momma mo ani nna adom a wɔde reberɛ mo yesu kristo ahoyie mu so koraa,0.0645,0.1481,10.192,10.78,0.945
+18,held_freeze_018.wav,na yei ne asɛmpa a wɔaka akyerɛ mo no,na yei nye asɛmpa a wɔaka akyerɛ mo no,0.0345,0.1111,2.816,5.08,0.554
+19,held_freeze_019.wav,na mmom sɛ moyɛ papa na mohunu amane na moto mo bo ase a yei na ɛyɛ animuonyam nyankopɔn anim,na mmom sɛ moyɛ papa na mohu amane na moto mo bo ase a yei na ɛyɛ animuonyam nyankopɔn anim,0.027,0.05,8.336,8.8,0.947
+20,held_freeze_020.wav,na yei na wɔbɔɔ din frɛɛ mo ɛfiri sɛ kristo nso hunuu amane maa mo gyaa mo nhwɛsoɔ sɛ monni n'anammɔn akyi,na yen na wɔbɔɔ din frɛɛ mo ɛfiri sɛ kristo so huu amane ma mogya mɔ nhwɛ soɔ sɛ monni nnana mɔn akyi,0.1059,0.4545,9.024,8.36,1.079
+21,held_freeze_021.wav,na da bi saulo ba yonatan ka kyerɛɛ n'abɔfra a ɔkura n'akodeɛ no sɛ bra ma yɛnkɔ filistifoɔ bansifoɔ a wɔwɔ nohoa no ho,na ada bi sauro baa yona tan ka kyerɛeɛ naabɔfra a wokura naakɔdiɛ no sɛ bramaa yɛnkɔ firestifoɔ bansifoɔ a wɔwɔ no hoaa no ho,0.1458,0.5833,9.856,6.02,1.637
+22,held_freeze_022.wav,monkɔ nkɔhwehwɛ mu yie na monhwɛ nhunu faako a ɔhyɛ ne onii ko a ɔhunuu no hɔ,monkɔ nkɔrewra mu yie na moherɛhunu fako a ɔhyɛne onnieko a wɔhunuu no hɔ,0.2131,0.5294,6.896,5.78,1.193
+23,held_freeze_023.wav,awurade mmu me ne wo ntam atɛn na awurade nnye m'aweretɔdeɛ wo nsam,awurade mu mmeyi ne wo ntam atɛn na awurade nyɛ m reretɔ deɛ wo nsɛm,0.1818,0.5385,5.888,4.8,1.227
+24,held_freeze_024.wav,ɛnna akis de siklag maa no da no ara enti siklag danee yuda ahemfo deɛ de bɛsi nnɛ yi,ɛnna artis disikra maa no da no ara enti sikra danee yuda ayɛmfo deɛɛ deɛ bɛsi nna yi,0.1791,0.4211,6.816,6.72,1.014
+25,held_freeze_025.wav,wɔsoma timoteo kɔ tesalonika,wɔsoma timoteo kɔ tesalonika,0.0,0.0,2.4,4.879,0.492
+26,held_freeze_026.wav,awia ne anadwo yɛsrɛ pii sɛ yɛbɛhunu mo anim na yɛama mo gyidie awie mayɛ,wia ne anadwo yɛsaa pii sɛ yɛbɛnhunu mmo anim na yama mu gyigyi awie mayɛ,0.1695,0.4667,7.728,5.56,1.39
+27,held_freeze_027.wav,na mo deɛ anuanom monni esum mu na ɛda no abɛto mo sɛ owifoɔ,na mo deɛ anuanom munhi asum mu na ɛda no abɛto mo sɛ orifoɔ,0.0851,0.2143,6.112,5.22,1.171
+28,held_freeze_028.wav,monnnum honhom no monnte adiyisɛm atua,monnum honhom no monte adiyisɛm atie,0.1212,0.5,3.376,3.1,1.089
+29,held_freeze_029.wav,nanso mmerɛ santen hene onyankopɔn koro a ɔtease daa a wɔnhu no no anidie ne animuonyam nka no mmerɛ santen mfesanten,nanso mmerɛ sante yene onyankopɔn koro a ɔte asreda a wɔhu no no annidie ne animuonyam nfa nɔ mmerɛ sante mfi santen,0.1031,0.5238,9.712,8.46,1.148
+30,held_freeze_030.wav,nanso mmerɛ santen hene onyankopɔn koro a ɔte ase daa a wɔnhu no no anidie ne animuonyam nka no mmerɛ santen mfesanten,nanso mmerɛ santen ɛhee onyankopɔn koro a ɔte asee daa a wɔnhu no no anidie ne animuonyam nka no mmerɛ santen ofi santen,0.0515,0.1818,10.208,8.46,1.207
+31,held_freeze_031.wav,ɔbaa deɛ memma no kwan sɛ ɔnkyerɛkyerɛ anaasɛ ɔnni ɔbarima so na mmom ɔnyɛ komm,ɔba deɛ mema no kwan sɛ ɔnkyerɛkyerɛ anaasɛ ondi ɔbarima so na mmom ɔnyɛ kon,0.0923,0.2667,7.12,5.38,1.323
+32,held_freeze_032.wav,ɛfiri sɛ wɔbɔɔ adam kane ansa na hawa redi hɔ,ɛfiri sɛ wɔbɔɔ adam kane ansan a awa aredi hɔ,0.0556,0.4,3.856,2.86,1.348
+33,held_freeze_033.wav,na yɛnni agyapadeɛ biara nso yisai ba no mu,na yɛnni agyapadeɛ biara nso yii sɛe ba no mu,0.0857,0.2222,2.944,3.24,0.909
+34,held_freeze_034.wav,na asa ne nnipa a wɔka ne ho no tii wɔn kɔduruu gerar,na asa ne nnipa a wɔka ne honhom no tii wɔn kɔduruu dara,0.1707,0.1538,4.032,3.4,1.186
+35,held_freeze_035.wav,na ɔhene salomo so senee asase so ahemfo nyinaa adedodoɔ ne nyansa fam,na ɔhene saloon so sene asase soɔ ahemfoɔ nyinaa adedodoɔ ne nyansa fam,0.0862,0.3077,5.472,5.919,0.924
+36,held_freeze_036.wav,na salomo dii israel nyinaa so hene yerusalem mfirinhyia aduanan,na salom dii israel nyinaa so hɛne yerusalem mfiri nhyia aduanann,0.0545,0.5,5.12,3.96,1.293
+37,held_freeze_037.wav,na m'ani da so sɛ mobɛhunu sɛ yɛn deɛ yɛnyɛ nnipa a wɔmfata,na mani da so sɛ mubɛhu sɛ yɛn de yɛn y nnipa a wɔmfa,0.1702,0.4615,5.024,4.72,1.064
+38,held_freeze_038.wav,na yɛntumi nyɛ hwee ntia nokorɛ no na mmom deɛ yɛtumi yɛ no yɛyɛ ma nokorɛ,na yɛnntumi nyɛ hwe ntia nokorɛ no na mmom deɛ yɛ tumi yɛ no yɛma nokorɛ,0.0678,0.375,5.936,6.06,0.98
+39,held_freeze_039.wav,awurade yesu kristo adom onyankopɔn dɔ ne honhom kronkron ayɔnkofa nka mo nyinaa,awurade yesu kristo adom onyankopɔn dɔɔ ne monhom kronkron ayankɔfa nka mo nyina,0.0735,0.3077,5.92,7.02,0.843
+40,held_freeze_040.wav,na meyɛɛ m'adwene sɛ meremfa awerɛhoɔ memma mo nkyɛn bio,na meyiɛ m'adwene sɛ meremfa awerɛhoɔ merema mo nkyɛn bio,0.0638,0.2,4.56,2.94,1.551
+41,held_freeze_041.wav,na yei ne ɔdɔ no sɛ yɛbɛnante sɛdeɛ ahyɛdeɛ no teɛ,na yei ne ɔdɔ no sɛ yɛmɛnantee sɛdeɛ ahyɛdeɛ no teɛ,0.05,0.0909,3.936,5.22,0.754
+42,held_freeze_042.wav,yei ne ahyɛdeɛ no sɛdeɛ moate firi mfitiaseɛ sɛ monnante mu,yei ne ahyɛdeɛ no sɛdeɛ moateɛfirii mfitiaseɛ sɛ monanti mo,0.102,0.3636,4.24,4.98,0.851
+43,held_freeze_043.wav,na m'ani da so sɛ mɛba mo nkyɛn na yɛde ano ne ano akasa na yɛn anigyeɛ awie pɛyɛ,na maanihi da so sɛ mɛba mo nkyɛn na yɛde ano ne anoɔ kasa na yɛn ani gye awie twɛyɛ,0.1111,0.3158,7.12,6.8,1.047
+44,held_freeze_044.wav,enti awurade se mpa a woaforɔ no woremfiri so nsiane na wuo na wobɛwuo,enti awurade sɛ mpa a wɔaforɔ no woremfirisu n siane na ɛwuo na wobɛwu,0.0877,0.5,6.24,5.32,1.173
+45,held_freeze_045.wav,hwɛ ogya afiri ɔsoro aduru abɛhye akane aduonum so asafohene baanu no ne wɔn aduonum aduonum no na afei ma me kra boɔ nyɛ den w'ani so,twɛ ogya afiri ɔso aduuu abɛhyee akane aduonum nso asafohene baanunu ne wɔn aduonom aduonom no na afei mame kraa boɔ nyɛ den wani so,0.1019,0.4815,10.352,11.5,0.9
+46,held_freeze_046.wav,na ne na din de yehoadin a ɔfiri yerusalem,na ne na din de ahoadi a wɔfiri yerusalem,0.1176,0.2222,3.968,3.42,1.16
+47,held_freeze_047.wav,na wɔbaa israel nsraban mu no israel sɔre kunkumm moabfoɔ na wɔdwanee wɔn anim na wɔtaa wɔn kɔkunkumm moabfoɔ,na wɔbaa israel nsa banmunu no israel sɔre akunkum mmafoɔ na wɔdwanee wɔn anim na wɔtaa wɔn nkokunkum mmafoɔ,0.1099,0.3158,9.264,8.26,1.122
+48,held_freeze_048.wav,okristoni frɛ ne ne yie no,ɔkristo nnehe firɛ ne ne yii no,0.3333,0.6667,2.944,2.14,1.376
+49,held_freeze_049.wav,ɛfiri sɛ deɛ yeinom abɔ no no yɛ onifirani na n'ani anyam ɔnhunu akyiri adeɛ na ne werɛ afiri ne bɔne a wayɛ dada no ho hohorɔ,ɛfiri sɛ deɛ yenum abɔ no no yɛ onyifrɛni na naninyam honhunu akyii adeɛ na dererɛ afiri ne bɔne a wɔyɛ dada ne ho rɔ,0.18,0.4074,10.752,11.9,0.904
+50,held_freeze_050.wav,enti mmom anuanom mommɔ mmɔden nhyɛ mo frɛ ne mo yie mu den na sɛ moyɛ yeinom a morensunti da,enti mmom anuanom monwɔ mmɔ den nhyɛ mo frɛ ne moye mo den na sɛ moyɛ yeinom a morensu nti,0.0811,0.4,7.344,9.54,0.77
+51,held_freeze_051.wav,ɛno mu na ɔsoro bɛsɔ ogya asɛeɛ na wiem mfitiasedeɛ anane ahye,ɛnomu na ɔsoro bɛsɔ w'agya asɛeɛ na wiim mfitiasedeɛ anani ahye,0.098,0.4167,5.92,5.18,1.143
+52,held_freeze_052.wav,na wɔka kyerɛɛ dawid sɛ uria ansiane ankɔ ne fie,na wɔka kyerɛɛ dawid sɛ nwia ɛnsan ankɔ ne fie,0.1282,0.2,4.256,3.24,1.314
+53,held_freeze_053.wav,na dawid soma maa wɔkɔɔ tamar nkyɛn efie sɛ kɔ wo nua amnon fie ɛ na kɔyɛ aduane ma no,na dawid suma maa wɔkɔɔ tama nkyɛn ɛfie sɛ kawnua ano mfie ɛ na kɔyɛ aduanemano,0.1045,0.55,7.888,5.68,1.389
+54,held_freeze_054.wav,na dawid sii afɔrebukyia maa awurade wɔ hɔ na ɔbɔɔ ɔhyeɛ afɔdeɛ ne asomdwoeɛ afɔdeɛ,na dawid sii afɔdeabukyia maa awurade wɔ hɔ na ɔbɔɔ ɔhyiɛ afɔdeɛ ne asomfiɛ ahɔdeɛ,0.1159,0.2667,7.152,4.86,1.472
+55,held_freeze_055.wav,na ɔde asraafoɔ bansifoɔ tenaa edom edom nyinaa mu na ɔde bansifoɔ tenatenaeɛ na edomfoɔ nyinaa bɛyɛɛ dawid nkoa,na ɔde asrafoɔ bansifoɔ tena dom ɛdom nyinaa mu na ɔde bansifoɔ tena tenaeɛ na ɛdomfoɔ nyinaa bɛyɛɛ dawid nko,0.0638,0.4211,8.64,7.74,1.116
+56,held_freeze_056.wav,mo boasetɔ ne gyidie a mokura mu mo taa nyinaa ne amaneɛ a momiaa mo ani hunuiɛ no mu nti ɛma yɛn ara yɛhoahoa yɛn ho ma mo wɔ nyankopɔn asafo no mu,mobo asetɔ ne gyidie a mokura mu moɔtaa nyinaa ne amaneɛ a mo miaa mo ani hunu yɛn no mu nti ɛma yɛn ara yɛhɔahoa yɛn homa mo wɔ onyankopɔn asafo no mu,0.0431,0.3636,11.456,11.68,0.981
+57,held_freeze_057.wav,na wɔnhwɛ n'anwanwadeɛ wɔ wɔn a wɔagye adie nyinaa mu ɛfiri sɛ wɔagye yɛn adanseɛ a yɛdii mo no adi ɛda no ara mu,na wɔn hwɛ nanwamadeɛ wɔ wɔn a wɔagye adi nyinaa mu ɛfiri sɛ wɔagyeyɛn adanseɛ a yidii mu no adi ɛda wo ara mu,0.0778,0.375,8.032,7.78,1.032
+58,held_freeze_058.wav,emu na ɔnam yɛn asɛmpa no so afrɛ mo aba na moanya yɛn awurade yesu kristo animuonyam,emu na ɔnam yɛn asɛmpa no so afrɛ mo aba na moanya yɛn awurade yesu kristo animuonyam,0.0,0.0,7.12,5.72,1.245
+59,held_freeze_059.wav,na yɛte sɛ ebinom wɔ hɔ a wɔnenam basabasa wɔ mo mu na wɔnyɛ adwuma na mmom wɔyɛ terɛterɛ,na yɛte sɛ ebinu wɔ hɔɔ a wɔne nam basabasa wɔ mo mu na wɔnyɛ adwuma na mmom wɔyɛ terɛterɛ,0.0423,0.2105,7.936,5.88,1.35
+60,held_freeze_060.wav,hunu deɛ meseɛ yi na awurade bɛma wo ade nyinaa mu nteaseɛ,hunu deɛ meseɛ yi na awurade bɛma wɔ ade nyinaa mu ntiaseɛ,0.0426,0.1667,4.4,4.04,1.089
+61,held_freeze_061.wav,bɔ mmɔden gyina nyankopɔn anim sɛdeɛ ɔfata sɛ odwumayɛni a ɛnni sɛ ɔfɛreɛ na ɔpɛɛpɛɛ nokwasɛm no mu pɛpɛɛpɛ,bɔmmɔ din gyina onyankopɔn anim sɛdeɛ ɔfata sɛ odwuma y ani a ɛnnyi sɛ ɔfɛreɛ na ɔpɛrpɛ nokwasɛm no mu pɛteɛpɛ,0.0899,0.4737,8.32,8.28,1.005
+62,held_freeze_062.wav,nso wɔrenkɔ wɔn anim pii biara na wɔn gyimi bɛda adi nnipa nyinaa anim sɛdeɛ wɔn deɛ no nso yɛeɛ no,nso wɔrenkɔɔ wɔn anim pii biara na wɔn gyimi yi bɛda adi nnipa nyinaa dim sɛdeɛ wɔn deɛ no nso yɛeɛ no,0.0633,0.1429,6.368,6.92,0.92
+63,held_freeze_063.wav,na wo deɛ tena deɛ woasua no na woahunu afiri nokorɛ no mu,na wo deɛ tena deɛ wɔasua no na wɔahu afiri nokwara no mu,0.1522,0.2308,4.624,3.06,1.511
+64,held_freeze_064.wav,ɔdɔfo mebɔ mpaeɛ sɛ adeɛ nyinaa mu ɛnsi wo yie na nya ahoɔden sɛdeɛ asi wo kra yie no,ɔdɔ fo mebɔ mpaeɛ sɛ adeɛ nyinaa mu ɛnsi wo yie na nya amoɔden sɛdeɛ ɛsi wo kra yie no,0.0299,0.2105,9.024,8.52,1.059
+65,held_freeze_065.wav,na wogya wɔn kwan sɛdeɛ ɛsɛ nyankopɔn anim a na woayɛ no yie,na wagya wɔn kwan sɛdeɛ ɛsɛ nyankopɔn anim a na wɔayɛ no yie,0.0417,0.1538,5.248,5.82,0.902
+66,held_freeze_066.wav,na m'ani da so sɛ mɛhu mo ntɛm na yɛde ano ne ano akasa,na mani da so sɛ mehu mo ntɛm na yɛɛde ano ne ano ahase,0.119,0.2857,5.008,4.9,1.022
+67,held_freeze_067.wav,bobɔ nnamfonom no din mmaako mmaako kyea wɔn,wɔbɔ nnafonom no din mmako mmako kia wɔ,0.2162,0.75,3.648,4.94,0.738
+68,held_freeze_068.wav,sɛdeɛ asɛm a ɔde brɛɛ israel mma berɛ a ɔnam yesu kristo so kaa asomdwoeɛ ho asɛmpa no teɛ no ɔno ne nnipa nyinaa wura,sɛdeɛ asɛm a ɔde berɛ n ma berɛ a ɔnan yesu kristo so ka asomdwoɛ ho asɛmpa no teɛ no ɔno ne nnipa nyinaa wura,0.1277,0.24,8.736,8.12,1.076
+69,held_freeze_069.wav,na awurade ka kyerɛɛ paulo anisoadehunu mu anadwo sɛ nsuro kasa na mmua w'ano,na awurade ɛka kyerɛɛ paulo anisuade hunum mu anadwo sɛ nsuro kasa na ɛmu awɔano,0.0781,0.3571,5.472,6.4,0.855
+70,held_freeze_070.wav,na wɔamuamua wɔn ani na wɔamfa wɔn ani anhunu adeɛ,na wɔamuamua wɔn ani na wɔamfa wɔn ani ahunu deɛ,0.0488,0.2,3.616,3.48,1.039
+71,held_freeze_071.wav,wɔpaepaee mpo gilead anyinsɛnfoɔ mu,wɔpa apaee nepo bewiade annyinsamfoɔ mu,0.3548,1.0,3.376,2.88,1.172
+72,held_freeze_072.wav,bɔ wo ho adwaa kɔ yuda asase so na kɔdidi hɔ na hyɛ nkɔm wɔ hɔ,bɔɔ honaduakɔ yuda ahaase soo na kɔdidi wɔ na hyɛ nkɔmmɔ hɔ,0.2128,0.5,5.088,5.02,1.014
+73,held_freeze_073.wav,na wo deɛ wobɛwu asase a ɛso akum so,na awɔdeɛ wobɛwu asase a ɛso akum so,0.0714,0.2222,3.552,3.66,0.97
+74,held_freeze_074.wav,na asase mu nyinaa bɛpuhu sɛ asubɔnten nil,na asrase mu nyinaa bɛpuhu sɛ asubɔntenni re,0.0857,0.375,3.696,3.42,1.081
+75,held_freeze_075.wav,ɛnam gyidie a ɛwɔ onyankopɔn a ɔnyanee no firii awufoɔ mu no tumi adwuma so,ɛnam gyidie a ɛwɔ onyankopɔn a onyanee no frii awufoɔ mu no tumi adwuma so,0.0328,0.1333,5.296,4.54,1.167
+76,held_freeze_076.wav,na afei mo deɛ monyi abufuo koko bɔne bɔnepɛ abususɛm ne aniwusɛm nyinaa mfiri mo anomu ngu,na afei mo deɛ monyi abufo wo koko bone bone pɛ abususɛm ne adiwusam nyinaa mfiri mo ano mu nwu,0.0933,0.5294,8.656,9.22,0.939
+77,held_freeze_077.wav,ɛyerenom okununom mma awofoɔ nkoa ne awuranom,ɛyerenom kɔkuru nom mma awofoɔ nko ane awuranom,0.0769,0.5714,3.328,6.46,0.515
+78,held_freeze_078.wav,na afei yesu a wɔfrɛ no yusto wɔn a wɔfiri twetiatwa mu no kyea mo,na afei yesu a wɔfrɛ no risto wɔn a wɔfiri twetiatwa m mɔkyia mo,0.1154,0.2667,5.504,5.48,1.004
+79,held_freeze_079.wav,ɛfiri sɛ afei deɛ ahoɔden biara nni me mu na home biara nso nni me mu,ɛfiri sɛ afei deɛ ahoɔden biara ni me mu na home biara nso ni me mu,0.037,0.125,5.12,5.42,0.945
+80,held_freeze_080.wav,na wɔn a wɔbɔ apam no ho mmusuo no ɔde tɛkyerɛmakyene bɛsɛe wɔn ara nanso wɔn a wɔnim wɔn nyankopɔn no bɛhyɛ wɔn ho den na wɔayɛ adeɛ,na wɔn a wɔbɔ apam ne ho musuo no ɔde tehyɛm akyene bɛsɛe wɔn ara nanso wɔn a wɔni ngɔ onyankopɔn no bɛhyɛ wɔn mo den na wɔayɛ adeɛ,0.0943,0.2857,10.464,11.68,0.896
+81,held_freeze_081.wav,anadwo no ara na wɔkumm kaldeafoɔ hene belsasar,na adwo no ara na wɔkum kaudiafoɔ hene bersasaa,0.175,0.625,3.712,4.1,0.905
+82,held_freeze_082.wav,nanso ɔbɛbubu a ɛnyɛ onipa nsa na ɛbɛbubu no,nanso ɔbɛbubuo a ɛnyɛ wɔ nipa sana ɛnebubu no,0.1667,0.5556,4.08,3.36,1.214
+83,held_freeze_083.wav,nnanson na di dapɔnna no ma awurade wo nyankopɔn faako a wayie hɔ na awurade wo nyankopɔn bɛhyira wo wo nnɔbaeɛ mu ne wo nsa ano adwuma nyinaa mu enti ma w'ani nnye ara,nanso na din dɛkɔ no anoma awurade wo onyankopɔn fako a wɔaye hɔ na awurade wo onyankopɔn bɛhyirao wɔn ɔbaea mu ne wo nsa ano adwuma nyinaa mu enti ma wɔani nyi ara,0.1333,0.4118,13.44,11.9,1.129
+84,held_freeze_084.wav,ɔnanani nkyɛn na gye mfɛntomu na wo nua deɛ nnye ne hɔ bi na awurade wo nyankopɔn nhyira wo deɛ wode wo nsa bɛka nyinaa mu asase a worekɔ akɔfa no so,ɔnana ne henkyɛn nagye mfɛntɔ mu na wo nua deɛ ɛnyene obi na awurade onyankopɔn nhyira wo deɛ wɔdɛ wɔn nsa bɛkaa nyinaa mu asaase a worekɔ akɔfa no so,0.1186,0.5,10.752,11.38,0.945
+85,held_freeze_085.wav,deuteronomium aduonu nan,gyiti momu mminum aduonu nan,0.4091,1.0,2.08,3.42,0.608
+86,held_freeze_086.wav,na ɔsɔfoɔ no nnye kɛntɛn no mfiri wo nsam mfa nsi awurade wo nyankopɔn afɔrebukyia no anim,na ɔsɔfoɔ no nye kɛntan no mfiri wo nsɛm mfa nsi awurade wo nyankopɔn ahorebukyiaa no anyim,0.0946,0.2941,7.408,4.64,1.597
+87,held_freeze_087.wav,ahuhudeɛ mu ahuhudeɛ ɔsɛnkafoɔ no na ɔseɛ ne nyinaa yɛ ahuhudeɛ,ahuudeɛ mu ahuhu deɛ ɔsɛnkafoɔ no ho na ɔseɛ ne nyinaa yɛ ahuudeɛ,0.0755,0.4545,5.264,6.32,0.833
+88,held_freeze_088.wav,asɛm awieeɛ yɛ sene ne mfitiaseɛ,sɛm awieɛ yɛaserɛne mfiti aseɛ,0.1852,1.0,2.528,3.359,0.753
+89,held_freeze_089.wav,mede nyansa masɔ yei nyinaa mahwɛ mekaa sɛ mɛhunu nyansa nso ɛne me ntam ware,mede nyansa m'aso yerɛ nyinaa mahwɛ meka sɛ mabu nyansa so ɛne me ntam wawe,0.1746,0.4,7.056,7.86,0.898
+90,held_freeze_090.wav,na hwan na ɔnim asɛm ase kyerɛ,na hwan na onim asɛm ase kyerɛ,0.0417,0.1429,2.608,2.12,1.23
+91,held_freeze_091.wav,enti afei monyɛ ahɔhoɔ ne amamfrafoɔ bio na mmom moyɛ ahotefoɔ no yɔnko-man-mma ne nyankopɔn fiefoɔ,enti afei monyɛ awɔhoɔ ne amanfrafoɔ bio na mmom moyɛ ahotɛfoɔ no yɛnkomamma ne nyankopɔn fiefoɔ,0.0833,0.25,8.416,7.2,1.169
+92,held_freeze_092.wav,ne mu na yɛnam ne ho gyidie so anya nnamyɛ ne kwan ahotosoɔ mu,ne mu na yɛnam ne hoho gyidi nso anya nam yeɛ ne kwan anhwotosoɔ mu,0.1429,0.4286,5.84,4.42,1.321
+93,held_freeze_093.wav,na mommma wɔnte aniwudeɛ ne nkwaseasɛm anaa asereseresɛm a ɛnsɛ na mmom aseda,na mommaa wɔn te aniwudiɛ ne nkɔse asɛm anaa asesoɛsɛm a ɛn sɛ na mmom ase,0.1692,0.7692,6.336,6.56,0.966
+94,held_freeze_094.wav,yei nti monnyɛ nnipa a wɔnni adwene na mmom monyɛ nnipa a wɔhunu adeɛ a awurade pɛ yie,yi nti monyɛ nnipa a wonnuadwene na mmom monyɛ nnipa a wɔn hunu adeɛ a awurade parie,0.1014,0.4444,6.688,5.22,1.281
+95,held_freeze_095.wav,na wɔhyehyɛɛ nsa sika nkuruwa mu na nkuruwa no nso gu ahodoɔ na ɔhene nsa no dɔɔso sɛdeɛ ɛwɔ ɔhene no nsam,na wɔhyehyɛ nsa sita nkuruwa mu na nkuruwa no nso gua hodoɔ na ɔhene nsa ne dɔɔ so sɛdeɛ wɔ ɔhene no nsɛm,0.0588,0.4091,10.544,9.6,1.098
+96,held_freeze_096.wav,nanso haman sii ne ho so na ɔsii mu kɔɔ ne fie,nanso amansii ne ho so na ɔsii mu kɔɔ ne fie,0.0286,0.1667,4.304,3.9,1.104
+97,held_freeze_097.wav,nso yei nyinaa nnɔɔso mma me berɛ a mehunu yudani mordekai no sɛ ɔte ɔhene ponkɛseɛ mu yi,nso yei nyinaa na ɔso ma me berɛ a mehunu yudani moɔde kɛe no sɛ ɔteɛ ɔheepo mfɛsie mu yi,0.1667,0.4444,6.784,6.98,0.972
+98,held_freeze_098.wav,na yɛ ne mmɛn sisi ne ntwea nnan so,na yɛne mmarensisi ne ntwe a nae so,0.1852,0.7778,2.976,2.18,1.365
+99,held_freeze_099.wav,na aaron tenee ne nsa wɔ misraim nsuo so na mponkyerɛne ba bɛkataa misraim asase nyinaa so,na arom tenee ne nsa wo misraim nsu soɔ na mponkyerɛnne ba bɛkataa misrim asase nyinaa so,0.0946,0.3529,8.096,6.2,1.306
+100,held_freeze_100.wav,na awurade ka kyerɛɛ mose sɛ ka kyerɛ aaron sɛ tene wo poma no bɔ asase so mfuturo na ɛnnane edwie wɔ misraim asase nyinaa so,na awurade ka kyerɛɛ mose sɛ ka kyerɛɛ haron sɛ tenewopoma no bɔ asase so mfuturo na ɛnane dwi wɔ misraim asase nyinaa so,0.05,0.2692,9.776,9.02,1.084
+101,held_freeze_101.wav,na sɛ wobɔ ɔbɔnefoɔ no kɔkɔ na wansane amfiri ne bɔne no mu ne n'akwammɔne no so a ɔbɛwu n'amumuyɛ mu na wo deɛ woagye wo kra,na sɛ wobɔ ɔbɔnefoɔ no kɔkɔ na wɔ ansane amfiri ne bɔne nom ne akɔnmɔne no so a wɔbɛwu nyammyɛ mu na ɔwo deɛ woagye wo kra,0.1212,0.2963,9.328,10.48,0.89
+102,held_freeze_102.wav,on ne pi-beset mmeranteɛ bɛtotɔ nkrantɛ ano,wɔne ne pii bɛsa mmarantiɛ bɛtotɔ nprafna ano,0.3514,0.7143,3.488,3.86,0.904
+103,held_freeze_103.wav,ɛfiri sɛ wɔka sɛ awurade nhu yɛn awurade agya asase no,ɛfiri sɛ wɔka sɛ awurade no hu yɛn awurade agyaa asase no,0.0455,0.2727,4.272,5.02,0.851
+104,held_freeze_104.wav,na wɔtenatenaa ase bosome a ɛtɔ so du no da a ɛdi kan no mu sɛ wɔrehwehwɛ asɛm no mu,na watenatena se bosumi a ɛtɔnso du no da a ɛdi kaɛ no mu sɛ wɔrwehwehwɛ asɛm no mu,0.1231,0.35,6.752,5.36,1.26
+105,held_freeze_105.wav,hasum mma ahanu aduonu mmiɛnsa,ɛnsu mma anaranu aduro nu meɛnse,0.3462,1.0,2.736,2.2,1.244
+106,held_freeze_106.wav,yaala mma darkon mma gidel mma sefatia mma hatil mma pokeret-hasebaim mma ami mma,yahrama dako mma dida ma sefatia ma hatelen ma potelekerase bɛn ɛma ɛmi m,0.3676,0.9286,7.104,8.681,0.818
+107,held_freeze_107.wav,nsra a ɔkɔsraa yerusalem siria ne kilikia,nsra a wɔkɔsra yerusalem siria ne twerike,0.2286,0.2857,3.856,3.66,1.054
+108,held_freeze_108.wav,pam afenaa no ne ne ba ɛfiri sɛ afenaa ba no ne ɔdehyeɛ ba no renni adeɛ,pan afena no ne ne ba ɛfiri sɛ afena ba no ne ɔde seɛba no renni adeɛ,0.0893,0.2941,5.824,5.441,1.07
+109,held_freeze_109.wav,mommma yɛmpɛ animuonyam hunu nnyiyi yɛn ho abufuo nntentane yɛn ho,moma yɛmpɛ animuonyam nu nnyiyi yɛn hoom awufuo antintan yɛn ho,0.1786,0.4545,5.968,6.6,0.904
+110,held_freeze_110.wav,na isak kɔɔ filistifoɔ hene abimelek nkyɛn wɔ gerar,na isia kɔɔ farisifoɔ hene anina nkyɛn wɔ dara,0.3256,0.4444,5.12,4.18,1.225
+111,held_freeze_111.wav,na samla wui na saulo a ɔfiri rehobot a ɛda asuo no ho no bɛdii n'adeɛ,na samera wuri na sauro a wɔfiri rehubɔt a ɛda asuro no ho no bɛdi adeɛ,0.2,0.5,6.064,9.42,0.644
+112,held_freeze_112.wav,na yosef se momfa mo mmoa mmra na sɛ mo sika asa a mɛma mo bi magye mo mmoa,na yese se momfa mo mmoa mmara na sɛ mosika asa a mɛma mo bi no agye mo mo,0.1228,0.3684,7.232,7.38,0.98
+113,held_freeze_113.wav,ɛfiri sɛ abɔnefoɔ twa ɔteneneeni ho hyia,afiri sɛ abɔnefoɔ twa ɔtene ni ho sie,0.2059,0.5714,4.016,3.74,1.074
+114,held_freeze_114.wav,na ɛfeɛ ne ahohora bɛgu w'animuonyam so,na afie ne anhohora bɛguu animuonyam nso,0.2121,0.7143,2.864,2.2,1.302
+115,held_freeze_115.wav,wɔmfa mma dwonkyerɛni na wɔnto no m'asankuo so,wɔmfa mmadeonkyerɛni na ɔnto no ma asɛnkuo so,0.1026,0.625,4.464,6.02,0.742
+116,held_freeze_116.wav,mohwɛɛ adeɛ pii kwan na hwɛ ayɛ ketewa,mohwɛ adea pii kwan na hwɛ ayɛ twetoo,0.2258,0.375,3.84,3.34,1.15
+117,held_freeze_117.wav,so na ɛdan yi animuonyam bɛso akyire yi deɛ no bɛsene kane deɛ no asafo awurade na ɔseɛ na ɛha na mɛma asomdwoeɛ asafo awurade asɛm nie,so na ɛdan yi anuonyam bɛ so akyire yi deɛ no bɛsre kane deɛ no asafo awurade na ɔseɛ na ɛha na mɛma asomdwoɛ asafo awurade asɛm nie,0.0459,0.1852,11.488,10.8,1.064
+118,held_freeze_118.wav,na afei monhwɛ deɛ ɛfiri nnɛ rekorɔ yi ɛbɛba,na afei momhwɛ deɛ afiri na ɛbɛkorɔ yiyɛ dɛ,0.25,0.6667,3.264,3.08,1.06
+119,held_freeze_119.wav,na abɔfoɔ no mu hwan ho na waka pɛn sɛ tena me nifa so,na abɔhoɔ no mu hwanmo na wɔaka pɛn sɛ tena m'anifa so,0.122,0.4286,4.496,4.14,1.086
+120,held_freeze_120.wav,na wɔantumi deɛ wɔhyɛeɛ a ɛse na sɛ aboa bi mpo ho kɔka bepɔ no a wɔnsi no aboɔ,na wantumi deɛ wɔhyɛn a ɛse na sɛ aboa bi mpo ho kɔka bepɔ no a wɔsi no aboɔ,0.0656,0.1579,7.024,7.08,0.992
+121,held_freeze_121.wav,ɛnneɛ na homedadie da so ara wɔ hɔ ma nyankopɔn man,ɛnyɛɛ na homeda deedaso ara wɔ hɔ man nyankopɔn man,0.0976,0.4545,3.456,4.26,0.811
+122,held_freeze_122.wav,a ɔkaa sɛ yeinom ne m'apɛdeɛ,ɔka sɛ yehu ne maprɛdeɛ,0.3478,0.6667,2.784,2.66,1.047
+123,held_freeze_123.wav,adwamammɔ ne nsa ne nsa mono,dwaamabɔa ne nsa ne nsa mo ho,0.2609,0.5,2.496,2.64,0.945
+124,held_freeze_124.wav,na efraim adane sɛ aburuburo,na erusaim ada ne sɛ ɛbo owuro,0.3333,1.0,2.72,2.28,1.193
+125,held_freeze_125.wav,wɔyɛ ɔman a wɔn ho yɛ hu na wɔfa aman ara firi akyirikyiri ne bɛnkyɛeɛ,wɔyɛ ɔman a wɔn ho yɛ hu na wɔfa aman ara firii atirikiri ne bɛnkyɛɛ,0.0893,0.2,5.328,6.72,0.793
+126,held_freeze_126.wav,na ɔman no bɛtena sion wɔ yerusalem na worensu bio dom na ɔbɛdom woɔ atie wo nteam no ɔte ara pɛ a ɔbɛgye wo so,na ɔmaa no bɛtena nsaon wɔ yerusalem na aworensu bio dom na ɔbɛdom wɔ atie wɔnteam no ɔteaa pɛ a ɔbɛgyɛ wo so,0.092,0.36,8.96,11.72,0.765
+127,held_freeze_127.wav,asomdwoeɛ kwan deɛ wɔnnim,sumdia kwan deɛ wɔ nim,0.3182,0.75,1.92,2.2,0.873
+128,held_freeze_128.wav,sɛ wɔsɔ obi hwɛ a mma no nnka sɛ onyankopɔn na ɔsɔ me hwɛ,sɛ wɔsɔ obi hwɛ a ma no nka sɛ onyankopɔn na ɔsɔ me hwɛ,0.0455,0.1429,4.688,4.84,0.969
+129,held_freeze_129.wav,na moka kyerɛ ohiani no sɛ wo deɛ gyina nohoa anaasɛ tena me nan ase adwa ho ha,na moka kyerɛ ohiani no sɛ wo deɛ gyina no m a anaasɛ ɛtena me naaase adwa mo ha,0.0806,0.3889,6.192,7.8,0.794
+130,held_freeze_130.wav,mommrɛ mo ho ase awurade anim na ɔbɛma mo so,mommerɛ mo ho ase awurade anim na ɔbɛma mo so,0.0286,0.1,3.904,3.42,1.142
+131,held_freeze_131.wav,na ɔka kyerɛɛ wɔn sɛ sɛɛ ne sɛɛ na mika ne me adie na wabɔ me paa na mabɛyɛ ne sɔfoɔ,na ɔka kyerɛɛ wɔn sɛ sɛɛ ne sɛɛ na meka ne me adie na wɔbɔ me pa na amabɛyɛ ne sɔfoɔ,0.0625,0.1905,6.928,7.16,0.968
+132,held_freeze_132.wav,nso na israel mmarima no akeka ntam mispa sɛ yɛn mu biara mmfa ne ba mmma benyamin awareɛ,nso na israel marima no akeka ntɛm mispa sɛ yɛmu biara mfa ne ba mma benyamin aware,0.0833,0.3889,7.152,6.08,1.176
+133,held_freeze_133.wav,na anadwo no ara awurade ka kyerɛɛ no sɛ sɔre siane kɔ nsraban no mu na mede mahyɛ wo nsa,na anadwonu ara awurade ka kyerɛɛ no sɛ sɔresianee kɔ nsrabaeɛ no mu na mede mahyɛ wɔn sɛ,0.0857,0.35,7.216,5.48,1.317
+134,held_freeze_134.wav,na wɔbɛbua wɔn sɛ ɛfiri sɛ wɔagya awurade wɔn nyankopɔn apam na wɔakɔsɔre anyame foforɔ asom wɔn,na wɔbɛbua wɔn sɛ ɛfiri sɛ wɔgya awurade wɔ onyankopɔn apam na wɔakɔsɔre anyami foforɔ asomo,0.075,0.3529,7.344,7.36,0.998
+135,held_freeze_135.wav,na wahyɛ sɛ ɛmmra,na wɔahyɛ sɛ ɛmma,0.1429,0.5,1.584,3.32,0.477
+136,held_freeze_136.wav,na moduabo sɛ nantwiburuwa ɛserɛ mono mu,na modua bo sɛ nantwiburu a ɛsrɛ momu mu,0.1176,0.8571,3.424,4.02,0.852
+137,held_freeze_137.wav,odwanhwɛfoɔ pa no,wɔgan hwɛ foɔ pa no,0.2,1.0,1.52,2.72,0.559
+138,held_freeze_138.wav,na maria magdalene ba bɛka kyerɛɛ asuafoɔ no sɛ mahunu awurade ne nsɛm a ɔka kyerɛɛ no no nyinaa,na maria madarin ba bɛka kyerɛɛ asuafoɔ no sɛ mahum awurade ne nsɛm a wɔka kyerɛɛ no no nyina,0.1026,0.2105,6.24,6.84,0.912
+139,held_freeze_139.wav,ɛnna yesu see wɔn sɛ mereka akyerɛ mo nokorɛ mu pa ara sɛ sɛ moanni onipa ba no honam na moannom ne mogya a monni nkwa mo mu,ɛnha yesu see wɔn sɛ ma rɛka akyerɛ mo nokora mu paara sɛ sɛ moanni onipa ba no honam na moanno nni hogya a monni nkwam mu,0.0825,0.3929,8.992,8.88,1.013
+140,held_freeze_140.wav,me nso mewɔ nteaseɛ sɛ mo ara,me nso mewɔ nteaseɛ sɛ mo a,0.087,0.1429,2.32,2.58,0.899
+141,held_freeze_141.wav,na sɛ wɔnkasa bio na wɔgyina hɔ,na sɛ wɔn nkasa bio na wɔgyina wɔ,0.08,0.4286,2.88,2.7,1.067
+142,held_freeze_142.wav,wowɔ nsa sɛ nyankopɔn deɛ,wowɔ nsa sɛ nyankopɔn deɛ,0.0,0.0,2.368,2.04,1.161
+143,held_freeze_143.wav,ɛfiri sɛ wɔadi bɔne kɛseɛ,ɛfiri sɛ wɔadie bɔne kɛseɛ,0.0476,0.2,2.528,2.22,1.139
+144,held_freeze_144.wav,na nkokoɔ asene nufosuo,na nkokɔɔ asene no fusuo,0.15,0.75,2.208,2.4,0.92
+145,held_freeze_145.wav,na mɛtɔ wɔn mogya so were a mentɔɔɛ no,na matɔɔ wɔn hogya so reɛ a mentoɛ no,0.2667,0.4444,3.152,2.5,1.261
+146,held_freeze_146.wav,nanso nnipa no bɔɔ mmɔden biara sɛ wɔresane aba asase pɛsɛɛ so na wɔantumi ɛfiri sɛ na ɛpo no gu so rehuru hyia wɔn ara,nanso nnipa no bɔɔ mmɔdeyn biara sɛ wɔresane aba asase pɛsɛ so na wɔantumi ɛfiri sɛ na ɛpo no wosurehuru hyia wɔn ara,0.0526,0.2,9.552,9.46,1.01
+147,held_freeze_147.wav,ɛnna awurade ka kyerɛɛ apataa no maa ɔkɔfee yona too asase pɛsɛɛ so,ɛnna awurade ka kyerɛɛ apataanom a ɔkɔfe yona too asaase pɛsɛɛ so,0.0545,0.3846,4.704,6.4,0.735
+148,held_freeze_148.wav,yona ɛnan,no na ɛnnani,0.375,1.5,1.488,2.02,0.737
+149,held_freeze_149.wav,na yosua ne israel nyinaa hunuu sɛ atɛfoɔ no afa kuro no na kuro no mu wisie retu kɔ soro no wɔsanee wɔn akyi bɛkunkumm ai mmarima no,na ɛde osua ne israel nyinaa hunuu sɛ atɛfoɔ no aha kuro no na kuro no mu bisie betu kɔ soro no wɔsanee wɔn akyi ɛkunkum ae mmarima no,0.0849,0.25,10.24,8.64,1.185
+150,held_freeze_150.wav,ɛnna wɔka kyerɛɛ yosua sɛ wo nkoa ne yɛn,ɛnna wɔka kyerɛɛ yusua sɛ wonkoa no yɛn,0.0625,0.4444,3.76,3.08,1.221
+151,held_freeze_151.wav,na ɔyɛɛ wɔn saa na ɔyii wɔn firii israelfoɔ nsam na wɔanku wɔn,na ɔyɛɛ wɔn saa na ɔyii wɔn firii israelfoɔ nsam na wɔanku wɔn,0.0,0.0,7.056,4.539,1.555
+152,held_freeze_152.wav,na mepɛ sɛ mekae mo a moahunu yei prɛko dada sɛ awurade gyee ɔman no firii misraim asase soɔ no akyire yi no ɔsɛee wɔn a wɔannye annie no,na bɛtwɛ sɛ mekae mo a moahunu yei prɛkɔ dada sɛ awurade agyee ɔman no firi minsimim asase soɔ no akyire yi no ɔsɛe wɔn a wɔanyɛ ani no,0.1376,0.2759,10.896,11.94,0.913
+153,held_freeze_153.wav,saa ara na yeinom nso yɛ adaeɛsofoɔ a wɔgu honam ho fi na wɔte tumidie atua na wɔka animuonyamfoɔ ho nsɛmmɔne,saa ara na yɛn hum so yɛɛ adaesofoɔ a wɔgu honam ho fi na wɔte tumi die atua na wɔka anunyamfoɔ ho asamo ne,0.1573,0.4762,8.416,10.52,0.8
+154,held_freeze_154.wav,wabu ne sese no agu sɛ turo mu deɛ a,wabuu ne sese no agu sɛ turo mu deɛ,0.0741,0.2,3.056,2.74,1.115
+155,held_freeze_155.wav,na mede makyekyere wo werɛ ababaa sion babaa,na mede makyekyere wo werɛ ababa a sɛn baba,0.0811,0.5,4.48,3.94,1.137
+156,held_freeze_156.wav,twɛn awurade nkwagyeɛ ɛyɛ ma ɔbarima sɛ ɔsoa kɔnnua,twɛe awurade nkwa gyeɛ ɛyɛ ma ɔbarima sɛ ɔsoakɔ nu,0.0698,0.5556,4.816,4.28,1.125
+157,held_freeze_157.wav,ɛfiri sɛ ɔhonam biara nkwa wɔ mogya no mu na mede ama mo afɔrebukyia no so sɛ wɔmfa mpata mma mo ho na mogya na wɔde pata ma ɔkra,ɛfiri sɛ ɔhonam biara nkwa wɔ mogya no mu na medeɛ ama mo ho afore bokyia so sɛ wɔmfa mpata mma mo ho na magya na wɔne pata ma ɔtwrɛ,0.1188,0.2414,10.656,10.4,1.025
+158,held_freeze_158.wav,na fa esiam to taterɛ dummienu olonka abupɛn du mu mmienu nyɛ taterɛ baako,na fa asiam to taterɛ dumie nu ɔdo nka abupɛn du mu mmienu ɛnyɛ taterɛ bako,0.0984,0.5,6.944,6.18,1.124
+159,held_freeze_159.wav,wɔmfa ngo nkye no dadeɛ ayowa mu yɛ no nkyekyeewa bra yɛ no sɛ aduane afɔdeɛ a wɔatoto abubu mu asinasini bra na ɛnyi hwa hwanhwam mma awurade,wɔmfa nho nkye no dadeɛ arewa mu yɛ no nkyekyew abra yɛ no sɛ aduane afɔdeɛ a watotoo abubu mu asimasini bra na anyi a wo anwuam mma awurade,0.1217,0.3571,11.376,11.0,1.034
+160,held_freeze_160.wav,obiara a ɔbɛhwehwɛ sɛ ɔgye ne kra no ɛbɛfiri ne nsa na obiara a ne kra bɛfiri ne nsa no ɔbɛgye no nkwa,obiara a ɔbɛhwehwɛ sɛ ɔgye ne kraa no ɛbɛfiri ne nsa na obiara a ne kra bɛfiri no nsa no ɔbɛgye no nko,0.05,0.1304,7.952,7.5,1.06
+161,held_freeze_161.wav,na simon buaa sɛ owura yɛayɛ adwuma anadwo yi nyinaa na yɛannya hwee nanso w'asɛm nti mɛgu asau no,na simon bua sɛ wura yɛayɛ adwuma anadwoye nyinaa na yɛnya hwee nanso w'asɛm nti mɛbu asɛm no,0.1,0.3684,8.992,9.6,0.937
+162,held_freeze_162.wav,na ɔfaa paanoo nnum ne mpataa mmienu no hwɛɛ ɔsoro hyiraa so na ɔbubu de maa asuafoɔ no sɛ wɔnkyɛ mma nkurɔfokuo no,na ɔfa apano nnum ne nkwata mmianu no hwɛ ɔsoro hyira so na ɔbubu dama asuafoɔ sɛ wankyɛ mma nkurɔfokuo no,0.1505,0.4348,8.96,7.94,1.128
+163,held_freeze_163.wav,nso moka sɛ hwɛ ɔbrɛ bɛn nie,nso no wɔka sɛ hwɛ ɔberɛ bɛ annyie,0.2727,0.7143,2.576,3.08,0.836
+164,held_freeze_164.wav,mo nsɛm yɛ me so den awurade na ɔseɛ,moho nsɛm yɛ me so den awurade na ɔseɛ,0.0714,0.1111,3.2,2.64,1.212
+165,held_freeze_165.wav,mokaa sɛ nyankopɔn som yɛ ɔkwa na ɛyɛ mfasoɔ bɛn sɛ yɛhwɛɛ n'ahwɛdeɛ na yɛnantee birisi mu wɔ asafo awurade anim,moɔtwa sɛ nyankopɔn nsom yɛ ɔkwa na ɛyɛ mfasoɔ bɛn sɛ yɛhwerɛe n'ahweɛdeɛ naye nante besimu wɔ asafo awurade anim,0.1413,0.381,9.424,9.6,0.982
+166,held_freeze_166.wav,na wɔduruu kapernaum no wɔn a wɔgyegye dwetɛbena fa toɔ no baa petro nkyɛn sɛ mo kyerɛkyerɛfoɔ no ntua ɛtoɔ no anaa,na wɔduruu kapernao mo wɔn a wɔgyegye de tabinafa atoɔ no baa petro nkyɛn sɛ moɔkyerɛkyerɛfoɔ no ntua ɛtoɔ no ana,0.0851,0.3636,8.032,8.66,0.927
+167,held_freeze_167.wav,sɛ ɛba saa a ɔbɛtane baako na wadɔ baako anaasɛ ɔde ne ho bɛbata baako no na wabu baako animtia,sɛ ɛbasa a wɔbɛtan bako na wɔdo bako anaa sɛ ɔde ne ho bɛbɛtɔ bako no na wɔabu bako anim nti,0.1711,0.7,7.28,7.74,0.941
+168,held_freeze_168.wav,na sɛdeɛ ɛbɛyɛ na mobɛhunu sɛ onipa ba no wɔ tumi wɔ asase soɔ sɛ ɔde bɔne kyɛ nti ɔka kyerɛɛ obubuani no sɛ sɔre fa wo kɛtɛ na kɔ wo fie,na sɛdeɛ ɛbɛyɛ na mobɛhu sɛ onipa ban hɔ tumi wo asase soɔ sɛ ɔde bɔne kyɛn nti ɔka kyerɛɛ wuruboanin sɛ soaeefa wo kɛtɛ na kɔ wo fie,0.1321,0.3125,10.0,10.78,0.928
+169,held_freeze_169.wav,na nkɔmhyɛfoɔ no anim asinsiam,na nkɔmhyɛfɔ no anim asinsiɛm,0.0769,0.4,2.816,2.3,1.224
+170,held_freeze_170.wav,na ɔtete mu a ɔgyefoɔ biara nni hɔ,na ɔtete mu a ɔgyefoɔ biara ni hɔ,0.037,0.125,3.488,2.56,1.363
+171,held_freeze_171.wav,ne deɛ beor ba bileam de buaa no,ne deɛ bere ba beeam di bua no,0.24,0.5,2.88,2.72,1.059
+172,held_freeze_172.wav,na ɔfiri hɔ kɔɔ n'anim kakra no ɔhunuu sebedeo ba yakobo ne ne nua yohane sɛ wɔn nso wɔ kodoɔ mu retetɛ wɔn asau mu,na ɔfiri hɔ kɔɔ nnim kakra no wɔhunu sebedeo ba yakobo ne ni nia yohane sɛ wɔn nso wɔ kodoɔ mu retetɛ wɔn asɛ womu,0.0989,0.24,9.072,8.86,1.024
+173,held_freeze_173.wav,na yesu se me nso merenka tumi ko a mede meyɛ yeinom menkyerɛ mo,na yesu see me nso merenka tumie kɔ a mede mea ayinom menkyerɛ mo,0.1176,0.3571,5.584,7.08,0.789
+174,held_freeze_174.wav,na wɔteeɛ no ɛyɛɛ wɔn anigyeɛ na wɔhyɛɛ no bɔ sɛ wɔbɛma no sika bi na ɔhwehwɛɛ sɛdeɛ ɔbɛnya kwan ayi no ama ɛberɛ a ɛsɛ mu,na wɔteɛ no ɛyɛ wɔ anigyeɛ na wɔhyɛɛ no bɔ sɛ wɔbɛma no sita bi na ɔhwehwɛɛ sɛdeɛ obiɛnya kwan ayi no ama ɛberɛa asɛm,0.0833,0.3333,9.6,9.24,1.039
+175,held_freeze_175.wav,afiri wo nyame fie mɛbɔ wo damena ɛfiri sɛ woadane ayɛ atantanneɛ,ɛfiri wɔ nyame fie merɛbɔ wo dame na ɛfiri sɛ wɔadane ayɛ atantanneɛ,0.0926,0.5,5.136,6.04,0.85
+176,held_freeze_176.wav,ne gyataburuwa adidibea a anka ɛwɔ hɔ no,ne gya taborua ɛdedebia a antwaa wɔ hɔ no,0.2727,0.625,3.344,2.92,1.145
+177,held_freeze_177.wav,miamia ntaayaa fononoo no mu,miemmia ntae a fo no row no mu,0.2917,1.2,2.144,2.16,0.993
+178,held_freeze_178.wav,na yesua woo yoiakim na yoiakim woo eliasib na eliasib woo yoiada na yoiada woo yonatan na yonatan woo yadua,na yesua woo yoiakim na yoiakim woo eliase na eliaseb woo yoiada na yoada woo yonatan na yonatan woo yadue,0.0562,0.2,12.992,10.38,1.252
+179,held_freeze_179.wav,nehemia dummiɛnsa,ne hamia dumiɛns,0.1875,1.5,1.568,2.9,0.541
+180,held_freeze_180.wav,rama ne geba mmarima ahansia aduonu baako,rama ne gyebar marima ahansia aduo nu bako,0.0857,0.7143,3.92,2.78,1.41
+181,held_freeze_181.wav,sebulon deɛ helon ba eliab,sebulon deɛ yarɔn ba awia,0.3182,0.4,2.848,2.06,1.383
+182,held_freeze_182.wav,na ɔkasaa sɛ aram na balak kɔfaa me firiiɛ,na ɔkasa sɛ aram na bara akɔfaamɛfiriiɛ,0.1176,0.5556,3.904,3.68,1.061
+183,held_freeze_183.wav,suhamfoɔ mmusua nyinaa sɛdeɛ wɔn a wɔkan wɔn no teɛ yɛ mpem aduosia nnan ne ahanan,sohamfoɔ musua nyinaa sɛdeɛ hɔn a wɔkan wɔn no tierɛ mpam aduusia nae ne ahanan,0.1493,0.5,6.816,6.48,1.052
+184,held_freeze_184.wav,na wo esau deɛ hwɛ wɔapra w'adeɛ apɛ w'ahuntadeɛ,na wonhen sao dee hewɛ wɔapra woadeɛ apɛ amtadeɛ,0.3,0.6667,4.912,3.88,1.266
+185,held_freeze_185.wav,ɛnsɛ sɛ anka wohyɛne me man kuro pono no mu,ɛresɛ sɛ anka wohyɛ ne ɛmɛman kuropon no mu,0.1471,0.6,3.216,3.42,0.94
+186,held_freeze_186.wav,a obiara renka mma esau fie,obiara rɛntwa ma esaw fie,0.2727,0.6667,2.4,2.94,0.816
+187,held_freeze_187.wav,me nua mewɔ wo dɔ ho anigyeɛ ne awerɛkyekyerɛ bebree sɛ woama ahotefoɔ akoma atɔ wɔn yam,me nua mewɔ wowo dɔn anigyeɛ ne awerɛkyekyerɛ bebree sɛ wɔanwa ahoteɛfoɔ akom a atɔ wɔn yam,0.1111,0.4118,7.76,6.84,1.135
+188,held_freeze_188.wav,mewɔ awerɛhyɛmu wɔ wo setie ho nti na meretwerɛ wo nwoma yi na menim sɛ wobɛyɛ asene deɛ maka yi mpo,mewɔ awerahyɛ mu wɔn hoo setiaahu ntin a meretwerɛ wo nhoma yi na menim sɛ womɛyɛ asre deɛ maka yi mpo,0.1375,0.4762,7.52,7.72,0.974
+189,held_freeze_189.wav,deɛ ɛwɔ soro deɛ ɛwɔ asase so ne deɛ ɛwɔ asase ase,deɛ ɛwɔ soɔ deɛ ɛwɔ asase so ne deɛ ɛwɔ asaase asɛ,0.1026,0.25,4.592,4.02,1.142
+190,held_freeze_190.wav,na me nyankopɔn bɛma mo deɛ ɛhia mo nyinaa sɛdeɛ n'ahonya no teɛ animuonyam mu kristo yesu mu,na me nyankopɔn bɛma mo deɛ ehiam nyinaa sɛdeɛ na ahonya no teɛ anyimuonyam mu kristo yesu mu,0.0526,0.2778,7.024,5.56,1.263
+191,held_freeze_191.wav,anuanom a wɔka me ho no kyeakyea mo,yɛrom a wɔka me ho no kyiakea mo,0.2143,0.25,2.688,2.8,0.96
+192,held_freeze_192.wav,saa na onimkafoɔ nyansafoɔ teɛ wɔ aso a ɛte asɛm soɔ,saa na onimkafoɔ nyansafoɔ tiɛɛ wɔ aso aɛte asan soɔ,0.0952,0.3636,4.096,5.58,0.734
+193,held_freeze_193.wav,ɛno na wobɛnante wo kwan so dwoodwoo,ɛno na wɔbɛnanteɛ wo kwa nso dwoɔdwoo,0.1,0.5714,3.504,2.74,1.279
+194,held_freeze_194.wav,abɔnefoɔ kwan te sɛ esum kabii,bɔnefoɔ kwan te sɛ ɛsum ta bi,0.16,0.6667,2.624,2.12,1.238
+195,held_freeze_195.wav,mma ahantanfoɔ nnni me amim,ɛmma ahantamfoɔ nnimi anem,0.2609,1.0,2.448,2.36,1.037
+196,held_freeze_196.wav,nnipa bebree se me sɛ ɔnni nkwagyeɛ nyankopɔn mu,nnipa bebree se mesɛ ɔnni nkwagyeɛ onyankopɔn mu,0.025,0.3333,4.096,3.98,1.029
+197,held_freeze_197.wav,sɛ daa wɔbisa me sɛ wo nyankopɔn wɔ he,sɛ daa wɔbirisa me sɛ onyankopɔn wɔ ahe,0.1333,0.4444,3.328,2.98,1.117
+198,held_freeze_198.wav,na metee sɛ ɛnne bi firi soro reka kyerɛ me sɛ sɔ deɛ aprannaa nson no aka no ano na ntwerɛ,na metee sɛ ɛni bi fwirisoro reka kyerɛɛ me sɛ sɔdeɛ apranam son no akan no ano na ntwerɛ,0.1127,0.4286,7.472,6.02,1.241
+199,held_freeze_199.wav,ɛfiri sɛ ɔnim sɛ ne berɛ a ɔwɔ yɛ tia,ɛfiri sɛ wɔnin sɛ deberɛ a ɔwɔ yɛ ti,0.1429,0.4,3.584,2.44,1.469
+200,held_freeze_200.wav,na ɔyɛ aboa a ɔdi kan no ahoɔdenneɛ nyinaa wɔ n'anim na ɔma asase ne wɔn a wɔtete soɔ koto aboa a ɔdi kan a wɔasa ne wuopira no,na ɔyɛ aboa a ɔdi fɛn no ɔhoɔdɛnne nyinaa wɔ nonim na wɔma asaaasere ne nwɔn a wɔtete soɔ koto aboa a ɔdi hwɛn a wɔasaa ne wuwu pira no,0.1919,0.3448,11.152,9.6,1.162

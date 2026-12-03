@@ -1,0 +1,129 @@
+{
+ "spk": {
+  "model": "microsoft/wavlm-base-plus-sv (WavLMForXVector)",
+  "n": 200,
+  "ceiling_real_vs_real_adjacent": {
+   "mean": 0.9134,
+   "median": 0.9393,
+   "ci95": [
+    0.9028,
+    0.9232
+   ]
+  },
+  "base": {
+   "mean": 0.8639,
+   "median": 0.8715,
+   "ci95": [
+    0.8548,
+    0.8728
+   ]
+  },
+  "pool": {
+   "mean": 0.9046,
+   "median": 0.9213,
+   "ci95": [
+    0.8936,
+    0.915
+   ]
+  },
+  "freeze": {
+   "mean": 0.886,
+   "median": 0.9014,
+   "ci95": [
+    0.8756,
+    0.8958
+   ]
+  },
+  "freezeflow": {
+   "mean": 0.8867,
+   "median": 0.9005,
+   "ci95": [
+    0.8767,
+    0.8959
+   ]
+  },
+  "paired_freezeflow": [
+   "freezeflow - base: +0.0228  95% CI [+0.0160, +0.0299]  (significant)",
+   "freezeflow - freeze: +0.0007  95% CI [-0.0037, +0.0050]  (not significant)",
+   "freezeflow - pool: -0.0179  95% CI [-0.0284, -0.0084]  (significant)"
+  ]
+ },
+ "simple_rescore": {
+  "ten": {
+   "models": {
+    "base": {
+     "simple_cer": 0.096,
+     "simple_wer": 0.3613
+    },
+    "pool": {
+     "simple_cer": 0.1868,
+     "simple_wer": 0.5421
+    },
+    "freeze": {
+     "simple_cer": 0.0827,
+     "simple_wer": 0.3631
+    },
+    "freezeflow": {
+     "simple_cer": 0.0856,
+     "simple_wer": 0.3814
+    }
+   },
+   "normalize_twi": {
+    "base": {
+     "cer": 0.096,
+     "wer": 0.3613
+    },
+    "pool": {
+     "cer": 0.1868,
+     "wer": 0.5421
+    },
+    "freeze": {
+     "cer": 0.0827,
+     "wer": 0.3631
+    },
+    "freezeflow": {
+     "cer": 0.0856,
+     "wer": 0.3814
+    }
+   }
+  },
+  "twi21": {
+   "models": {
+    "base": {
+     "simple_cer": 0.1275,
+     "simple_wer": 0.566
+    },
+    "pool": {
+     "simple_cer": 0.2568,
+     "simple_wer": 0.7547
+    },
+    "freeze": {
+     "simple_cer": 0.219,
+     "simple_wer": 0.7418
+    },
+    "freezeflow": {
+     "simple_cer": 0.1736,
+     "simple_wer": 0.6641
+    }
+   },
+   "normalize_twi": {
+    "base": {
+     "cer": 0.1275,
+     "wer": 0.566
+    },
+    "pool": {
+     "cer": 0.2568,
+     "wer": 0.7547
+    },
+    "freeze": {
+     "cer": 0.219,
+     "wer": 0.7418
+    },
+    "freezeflow": {
+     "cer": 0.1736,
+     "wer": 0.6641
+    }
+   }
+  }
+ }
+}
