@@ -89,14 +89,19 @@ def run_set(set_name, items, models=("base", "pool", "freeze", "freezeflow"), re
         return state[set_name]
     summary = {"set": set_name, "n": len(items), "models": {}}
     if real_wavs:
-        rrows = []
-        for i, w in enumerate(real_wavs, 1):
-            ref = normalize_twi(prompt_raw[i-1]) if prompt_raw else items[i-1]
-            hyp = judge(w)
-            nh = normalize_twi(hyp)
-            rrows.append({"idx": i, "file": Path(w).name, "ref": ref, "hyp": nh,
-                          "cer": round(_cer(ref, nh), 4), "wer": round(_wer(ref, nh), 4),
-                          "dur_real": round(sf.info(str(w)).duration, 3)})
+        _realp = RES / ("per_clip_%s_real.json" % set_name)
+        if _realp.exists():
+            rrows = json.loads(_realp.read_text(encoding="utf-8"))["rows"]
+            print("[%s] real-pass resumed from saved rows (%d)" % (set_name, len(rrows)), flush=True)
+        else:
+            rrows = []
+            for i, w in enumerate(real_wavs, 1):
+                ref = normalize_twi(prompt_raw[i-1]) if prompt_raw else items[i-1]
+                hyp = judge(w)
+                nh = normalize_twi(hyp)
+                rrows.append({"idx": i, "file": Path(w).name, "ref": ref, "hyp": nh,
+                              "cer": round(_cer(ref, nh), 4), "wer": round(_wer(ref, nh), 4),
+                              "dur_real": round(sf.info(str(w)).duration, 3)})
         json.dump({"set": set_name, "kind": "real", "rows": rrows},
                   open(RES / ("per_clip_%s_real.json" % set_name), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         with open(CSV_D / ("per_clip_%s_real.csv" % set_name), "w", newline="", encoding="utf-8") as fh:
@@ -106,26 +111,31 @@ def run_set(set_name, items, models=("base", "pool", "freeze", "freezeflow"), re
         print("[%s] REAL audio (judge floor): CER %.3f WER %.3f" % (set_name, summary["real"]["mean_cer"], summary["real"]["mean_wer"]), flush=True)
     for name in models:
         m = MODELS[name]
-        tk = _AT.from_pretrained(ORG[name])
-        S = WORK / ("synth_" + set_name + "_" + name); S.mkdir(exist_ok=True)
-        rows, t0 = [], time.time()
-        for i, ref_raw in enumerate(items, 1):
-            fp = S / (set_name[:4] + "_%s_%03d.wav" % (name, i))
-            dur = synth(m, tk, ref_raw, 33 + (i - 1), fp)
-            nh = normalize_twi(judge(fp))
-            ref = (normalize_twi(ref_raw) if set_name != "held200" else ref_raw)
-            d_real = (round(sf.info(str(real_wavs[i-1])).duration, 3) if real_wavs else None)
-            rows.append({"idx": i, "file": fp.name, "ref": ref, "hyp": nh,
-                         "cer": round(_cer(ref, nh), 4), "wer": round(_wer(ref, nh), 4),
-                         "dur_synth": dur, "dur_real": d_real,
-                         "pace": (round(dur / d_real, 3) if d_real else None)})
+        _prep = RES / ("per_clip_%s_%s.json" % (set_name, name))
+        if _prep.exists():
+            rows = json.loads(_prep.read_text(encoding="utf-8"))["rows"]
+            print("[%s] %s: resumed from per-clip rows (%d) - no re-synthesis" % (set_name, name, len(rows)), flush=True)
+        else:
+            tk = _AT.from_pretrained(ORG[name])
+            S = WORK / ("synth_" + set_name + "_" + name); S.mkdir(exist_ok=True)
+            rows, t0 = [], time.time()
+            for i, ref_raw in enumerate(items, 1):
+                fp = S / (set_name[:4] + "_%s_%03d.wav" % (name, i))
+                dur = synth(m, tk, ref_raw, 33 + (i - 1), fp)
+                nh = normalize_twi(judge(fp))
+                ref = (normalize_twi(ref_raw) if set_name != "held200" else ref_raw)
+                d_real = (round(sf.info(str(real_wavs[i-1])).duration, 3) if real_wavs else None)
+                rows.append({"idx": i, "file": fp.name, "ref": ref, "hyp": nh,
+                             "cer": round(_cer(ref, nh), 4), "wer": round(_wer(ref, nh), 4),
+                             "dur_synth": dur, "dur_real": d_real,
+                             "pace": (round(dur / d_real, 3) if d_real else None)})
         with open(CSV_D / ("per_clip_%s_%s.csv" % (set_name, name)), "w", newline="", encoding="utf-8") as fh:
             w = _csv.DictWriter(fh, fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)
         json.dump({"set": set_name, "model": name, "rows": rows},
                   open(RES / ("per_clip_%s_%s.json" % (set_name, name)), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         cs = [r["cer"] for r in rows]; ws = [r["wer"] for r in rows]
         pc = [r["pace"] for r in rows if r["pace"]]
-        sh = list(zip(*[err_shares(r["ref"], r["hyp"]) for r in rows]))
+        sh = list(zip(*[err_shares(r["ref"], r["hyp"]).values() for r in rows]))
         tot = sum(sum(s) for s in sh) if sh else 0
         summary["models"][name] = {"mean_cer": round(sum(cs) / len(cs), 4), "mean_wer": round(sum(ws) / len(ws), 4),
                                    "median_cer": round(_st.median(cs), 4),
